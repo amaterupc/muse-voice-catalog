@@ -322,6 +322,7 @@ function startPoll() {
 }
 function finishSegment() {
   stopPoll();
+  clearTimeout(watchTimer);
   clearUnmuteTimers();
   if (current) setStatus('再生終了： #' + current.num + ' ' + current.name);
 }
@@ -329,6 +330,26 @@ function showPlayerButtons(show) {
   el('unmute').hidden = !show;
   el('stop').hidden = !show;
   el('ytopen').hidden = !show;
+}
+let watchTimer = null;
+function watchPlayback(v) {
+  clearTimeout(watchTimer);
+  watchTimer = setTimeout(() => {
+    try {
+      if (current !== v) return;
+      const st = player && player.getPlayerState ? player.getPlayerState() : -1;
+      if (st === YT.PlayerState.PLAYING || st === YT.PlayerState.BUFFERING) return;
+      player.playVideo();
+      watchTimer = setTimeout(() => {
+        try {
+          const st2 = player.getPlayerState();
+          if (current === v && st2 !== YT.PlayerState.PLAYING && st2 !== YT.PlayerState.BUFFERING) {
+            setStatus('再生が始まりませんでした。プレーヤーの ▶ を押して再生してください（音が出ないときは「音を出す」も押してください）');
+          }
+        } catch (e) {}
+      }, 1500);
+    } catch (e) {}
+  }, 1500);
 }
 function playVoice(v) {
   if (typeof gtag === 'function') {
@@ -340,10 +361,13 @@ function playVoice(v) {
   showPlayerButtons(true);
   if (!ready) { setStatus('プレーヤー準備中です。少し待ってからもう一度押してください'); return; }
   try {
+    // iPhone等では音ありの自動再生が止められるため、まずミュートで再生を始め、直後にミュート解除を試みる
+    try { player.mute(); } catch (e) {}
     player.loadVideoById({ videoId: VIDEO_ID, startSeconds: v.seg[0], endSeconds: v.seg[1] });
     scheduleUnmute();
     startPoll();
     setStatus('再生中： ' + fmt(v.seg[0]) + '〜' + fmt(v.seg[1]) + '（' + (v.seg[1] - v.seg[0]).toFixed(1) + '秒間）');
+    watchPlayback(v);
   } catch (e) {
     setStatus('再生エラー: ' + e.message);
   }
@@ -387,7 +411,8 @@ el('list').addEventListener('click', e => {
 });
 ['q', 'f-gender', 'f-accent', 'f-tone', 'f-age', 'f-sort'].forEach(id => {
   el(id).addEventListener('input', render);
-  el(id).addEventListener('change', render);
+  // 検索欄の change はフォーカスが外れたときに発火し、直後の試聴クリックの瞬間に一覧を作り直してクリックを飲み込むため付けない
+  if (id !== 'q') el(id).addEventListener('change', render);
 });
 el('jp-btn').addEventListener('click', () => {
   jpOnly = !jpOnly;
@@ -396,7 +421,7 @@ el('jp-btn').addEventListener('click', () => {
   render();
 });
 el('stop').addEventListener('click', () => {
-  stopPoll(); clearUnmuteTimers();
+  stopPoll(); clearTimeout(watchTimer); clearUnmuteTimers();
   try { if (ready) player.stopVideo(); } catch (e) {}
   current = null;
   showPlayerButtons(false);
