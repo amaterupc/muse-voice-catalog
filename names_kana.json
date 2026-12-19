@@ -4,21 +4,6 @@
   "kana": "アリア",
   "missing": []
  },
- "avocado_v2:warm_concat_0305": {
-  "name": "Aria Variant 2",
-  "kana": "アリア・ヴェリーアント",
-  "missing": []
- },
- "avocado_v2:warm_mai01_en": {
-  "name": "Aria Variant 1",
-  "kana": "アリア・ヴェリーアント",
-  "missing": []
- },
- "avocado_v2:warm_short_0305": {
-  "name": "Aria Variant 3",
-  "kana": "アリア・ヴェリーアント",
-  "missing": []
- },
  "avocado_v2:MAI_03": {
   "name": "Helio",
   "kana": "ヘリオ",
@@ -124,26 +109,6 @@
   "kana": "カンファダント・トラムパト",
   "missing": []
  },
- "avocado_v2:casper_1_1x": {
-  "name": "Confident Chime 1_1x",
-  "kana": "カンファダント・チャイム・エクス",
-  "missing": []
- },
- "avocado_v2:casper_1_2x": {
-  "name": "Confident Chime 1_2x",
-  "kana": "カンファダント・チャイム・エクス",
-  "missing": []
- },
- "avocado_v2:casper_1_25x": {
-  "name": "Confident Chime 1_25x",
-  "kana": "カンファダント・チャイム・エクス",
-  "missing": []
- },
- "avocado_v2:casper_1_5x": {
-  "name": "Confident Chime 1_5x",
-  "kana": "カンファダント・チャイム・エクス",
-  "missing": []
- },
  "avocado_v2:ElvenWizard": {
   "name": "Ethereal Star",
   "kana": "イシリーアル・スタル",
@@ -164,34 +129,9 @@
   "kana": "リーガル・アイシカル",
   "missing": []
  },
- "avocado_v2:Vanessa": {
-  "name": "Cheerful Sunflower",
-  "kana": "チルファル・サンフラウアー",
-  "missing": []
- },
  "avocado_v2:Lily": {
   "name": "Mellow Saxophone",
   "kana": "メロウ・サクサフォウン",
-  "missing": []
- },
- "avocado_v2:Twenty": {
-  "name": "Bold Flag",
-  "kana": "ボウルド・フラグ",
-  "missing": []
- },
- "avocado_v2:Caitlin": {
-  "name": "Heroic Bugle",
-  "kana": "ヒロウイク・ブユーガル",
-  "missing": []
- },
- "avocado_v2:History": {
-  "name": "Learned Globe",
-  "kana": "ラーンド・グロウブ",
-  "missing": []
- },
- "avocado_v2:GrowthMindset": {
-  "name": "Encouraging Blossom",
-  "kana": "エンカーイジング・ブラサム",
   "missing": []
  },
  "avocado_v2:Argue": {
@@ -254,11 +194,6 @@
   "kana": "ライ・ヌーダル",
   "missing": []
  },
- "avocado_v2:vdc_36345": {
-  "name": "Kindly Glove",
-  "kana": "カインドリー・グラヴ",
-  "missing": []
- },
  "avocado_v2:vdc_3756": {
   "name": "Prudent Seed",
   "kana": "プルーダント・シード",
@@ -277,11 +212,6 @@
  "avocado_v2:vdc_13210": {
   "name": "Grumpy Cloud",
   "kana": "グラムピー・クラウド",
-  "missing": []
- },
- "avocado_v2:vdc_13453": {
-  "name": "Steady Blanket",
-  "kana": "ステディー・ブラングカト",
   "missing": []
  },
  "avocado_v2:vdc_13854": {
@@ -374,24 +304,9 @@
   "kana": "プラクタカル・マプ",
   "missing": []
  },
- "avocado_v2:vdc_NOID24": {
-  "name": "Cautious Seashell",
-  "kana": "コシャス・シーシェル",
-  "missing": []
- },
- "avocado_v2:vdc_NOID25": {
-  "name": "Timid Marshmallow",
-  "kana": "ティミド・マルシュメロウ",
-  "missing": []
- },
  "avocado_v2:vdc_NOID29": {
   "name": "Cranky Sandpaper",
   "kana": "クラングキー・サンドペイパー",
-  "missing": []
- },
- "avocado_v2:vdc_NOID30": {
-  "name": "Hopeful Kite",
-  "kana": "ホウプファル・カイト",
   "missing": []
  },
  "avocado_v2:vdc_NOID36": {
@@ -407,16 +322,6 @@
  "avocado_v2:vdc_NOID41": {
   "name": "Weary Suitcase",
   "kana": "ウィリー・スートケイス",
-  "missing": []
- },
- "avocado_v2:vdc_NOID42": {
-  "name": "Skeptical Fence",
-  "kana": "スケプタカル・フェンス",
-  "missing": []
- },
- "avocado_v2:vdc_NOID43": {
-  "name": "Genial Barrel",
-  "kana": "ジーンヤル・バラル",
   "missing": []
  },
  "avocado_v2:vdc_NOID46": {
@@ -442,11 +347,6 @@
  "avocado_v2:vdc_NOID59": {
   "name": "Questioning Candle",
   "kana": "クウェスチャニング・カンダル",
-  "missing": []
- },
- "avocado_v2:vdc_NOID60": {
-  "name": "Restless Sailboat",
-  "kana": "レストラス・セイルボウト",
   "missing": []
  },
  "avocado_v2:vdc_NOID63": {
@@ -509,29 +409,14 @@
   "kana": "ミスチャヴァス・マルバル",
   "missing": []
  },
- "avocado_v2:vdc_NOID26": {
-  "name": "Patient Blueprint",
-  "kana": "ペイシャント・ブループリント",
-  "missing": []
- },
  "avocado_v2:Q17": {
   "name": "Brisk Ink",
   "kana": "ブリスク・イングク",
   "missing": []
  },
- "avocado_v2:qvd_00052": {
-  "name": "Chipper Tambourine",
-  "kana": "チパー・タムバーイーン",
-  "missing": []
- },
  "avocado_v2:qvd_00059": {
   "name": "Spirited Canyon",
   "kana": "スピリティド・カンヤン",
-  "missing": []
- },
- "avocado_v2:qvd_00173": {
-  "name": "Grand Harp",
-  "kana": "グランド・ハルプ",
   "missing": []
  },
  "avocado_v2:qvd_00203": {
@@ -547,11 +432,6 @@
  "avocado_v2:qvd_00325": {
   "name": "Measured Sundial",
   "kana": "メジャード・サンダイル",
-  "missing": []
- },
- "avocado_v2:qvd_00494": {
-  "name": "Welcoming Scone",
-  "kana": "ウェルカミング・スコウン",
   "missing": []
  },
  "avocado_v2:qvd_00540": {
@@ -579,11 +459,6 @@
   "kana": "ミスティリーアス・カンダル",
   "missing": []
  },
- "avocado_v2:qvd_00667": {
-  "name": "Placid River",
-  "kana": "プラサド・リヴァー",
-  "missing": []
- },
  "avocado_v2:qvd_00698": {
   "name": "Trusty Beam",
   "kana": "トラスティー・ビーム",
@@ -592,11 +467,6 @@
  "avocado_v2:qvd_00827": {
   "name": "Stoic Thimble",
   "kana": "ストウイク・シムバル",
-  "missing": []
- },
- "avocado_v2:qvd_00887": {
-  "name": "Easygoing Harmonica",
-  "kana": "イージーゴウイング・ハルマニカ",
   "missing": []
  },
  "avocado_v2:qvd_00966": {
@@ -624,21 +494,6 @@
   "kana": "ダパー・カフ",
   "missing": []
  },
- "avocado_v2:qvd_01247": {
-  "name": "Kindly Bud",
-  "kana": "カインドリー・バド",
-  "missing": []
- },
- "avocado_v2:qvd_01304": {
-  "name": "Worldly Shawl",
-  "kana": "ワールドリー・ショル",
-  "missing": []
- },
- "avocado_v2:qvd_01332": {
-  "name": "Hearty Dish",
-  "kana": "ハルティー・ディシュ",
-  "missing": []
- },
  "avocado_v2:qvd_01372": {
   "name": "Serene Bowl",
   "kana": "サーイーン・ボウル",
@@ -647,11 +502,6 @@
  "avocado_v2:qvd_01376": {
   "name": "Brooding Boulder",
   "kana": "ブルーディング・ボウルダー",
-  "missing": []
- },
- "avocado_v2:qvd_01386": {
-  "name": "Perky Spool",
-  "kana": "パーキー・スプール",
   "missing": []
  },
  "avocado_v2:qvd_01406": {
@@ -664,16 +514,6 @@
   "kana": "トラングクワル・ソサー",
   "missing": []
  },
- "avocado_v2:qvd_01409": {
-  "name": "Plain Tack",
-  "kana": "プレイン・タク",
-  "missing": []
- },
- "avocado_v2:qvd_01498": {
-  "name": "Quirky Domino",
-  "kana": "クワーキー・ダマノウ",
-  "missing": []
- },
  "avocado_v2:qvd_01522": {
   "name": "Affable Sled",
   "kana": "アファバル・スレド",
@@ -684,24 +524,9 @@
   "kana": "スターン・タウアー",
   "missing": []
  },
- "avocado_v2:qvd_01619": {
-  "name": "Friendly Petal",
-  "kana": "フレンドリー・ペタル",
-  "missing": []
- },
- "avocado_v2:qvd_01645": {
-  "name": "Gruff Hinge",
-  "kana": "グラフ・ヒンジ",
-  "missing": []
- },
  "avocado_v2:qvd_01700": {
   "name": "Somber Monument",
   "kana": "サムバー・マンユーマント",
-  "missing": []
- },
- "avocado_v2:qvd_01739": {
-  "name": "Nimble Whisk",
-  "kana": "ニムバル・ウィスク",
   "missing": []
  },
  "avocado_v2:qvd_01767": {
@@ -709,34 +534,14 @@
   "kana": "スティル・ピル",
   "missing": []
  },
- "avocado_v2:qvd_01785": {
-  "name": "Fervent Flute",
-  "kana": "ファーヴァント・フルート",
-  "missing": []
- },
  "avocado_v2:qvd_01879": {
   "name": "Studious Scroll",
   "kana": "ストゥーディーアス・スクロウル",
   "missing": []
  },
- "avocado_v2:qvd_01937": {
-  "name": "Polite Sprout",
-  "kana": "パライト・スプラウト",
-  "missing": []
- },
- "avocado_v2:qvd_02005": {
-  "name": "Mild Bobbin",
-  "kana": "マイルド・ババン",
-  "missing": []
- },
  "avocado_v2:qvd_02074": {
   "name": "Cryptic Tunnel",
   "kana": "クリプティク・タナル",
-  "missing": []
- },
- "avocado_v2:qvd_02123": {
-  "name": "Playful Scooter",
-  "kana": "プレイファル・スクーター",
   "missing": []
  },
  "avocado_v2:qvd_02126": {
@@ -749,19 +554,9 @@
   "kana": "ゼスティ・クレラネト",
   "missing": []
  },
- "avocado_v2:qvd_02220": {
-  "name": "Glad Mug",
-  "kana": "グラド・マグ",
-  "missing": []
- },
  "avocado_v2:qvd_02252": {
   "name": "Sweeping Terrace",
   "kana": "スウィーピング・テラス",
-  "missing": []
- },
- "avocado_v2:qvd_02303": {
-  "name": "Peaceful Quilt",
-  "kana": "ピースファル・クウィルト",
   "missing": []
  },
  "avocado_v2:qvd_02331": {
@@ -769,24 +564,9 @@
   "kana": "シーザンド・ウォルナト",
   "missing": []
  },
- "avocado_v2:qvd_02370": {
-  "name": "Whimsical Locket",
-  "kana": "ウィムジカル・ラキト",
-  "missing": []
- },
  "avocado_v2:qvd_02390": {
   "name": "Astute Quill",
   "kana": "アストゥート・クウィル",
-  "missing": []
- },
- "avocado_v2:qvd_02406": {
-  "name": "Weighty Bell",
-  "kana": "ウェイティー・ベル",
-  "missing": []
- },
- "avocado_v2:qvd_02415": {
-  "name": "Even Pond",
-  "kana": "イーヴィン・パンド",
   "missing": []
  },
  "avocado_v2:qvd_02430": {
@@ -797,11 +577,6 @@
  "avocado_v2:qvd_02681": {
   "name": "Lopsided Pinecone",
   "kana": "ラプサイディド・パインコウン",
-  "missing": []
- },
- "avocado_v2:qvd_02686": {
-  "name": "Cheery Daffodil",
-  "kana": "チリー・ダファディル",
   "missing": []
  },
  "avocado_v2:qvd_02687": {
@@ -819,16 +594,6 @@
   "kana": "プラサド・ダク",
   "missing": []
  },
- "avocado_v2:qvd_02779": {
-  "name": "Courteous Cabinet",
-  "kana": "カーティーアス・カバナト",
-  "missing": []
- },
- "avocado_v2:qvd_02792": {
-  "name": "Obliging Bookshelf",
-  "kana": "アブライジング・ブクシェルフ",
-  "missing": []
- },
  "avocado_v2:qvd_02815": {
   "name": "Cool Shoelace",
   "kana": "クール・シューレイス",
@@ -844,34 +609,9 @@
   "kana": "カインド・ミタン",
   "missing": []
  },
- "avocado_v2:qvd_02840": {
-  "name": "Shrewd Keel",
-  "kana": "シュルード・キール",
-  "missing": []
- },
- "avocado_v2:qvd_02863": {
-  "name": "Bright Sticker",
-  "kana": "ブライト・スティカー",
-  "missing": []
- },
  "avocado_v2:qvd_03050": {
   "name": "Mellow Vine",
   "kana": "メロウ・ヴァイン",
-  "missing": []
- },
- "avocado_v2:qvd_03187": {
-  "name": "Flinty Medal",
-  "kana": "フリンティー・メダル",
-  "missing": []
- },
- "avocado_v2:qvd_03218": {
-  "name": "Tidy Ticket",
-  "kana": "タイディー・ティカト",
-  "missing": []
- },
- "avocado_v2:qvd_03232": {
-  "name": "Lulling Rug",
-  "kana": "ラリング・ラグ",
   "missing": []
  },
  "avocado_v2:qvd_03257": {
@@ -879,19 +619,9 @@
   "kana": "ジェナーアス・ヴェイス",
   "missing": []
  },
- "avocado_v2:qvd_03269": {
-  "name": "Commanding Arch",
-  "kana": "カマンディング・アルチ",
-  "missing": []
- },
  "avocado_v2:qvd_03286": {
   "name": "Wistful Charm",
   "kana": "ウィストファル・チャルム",
-  "missing": []
- },
- "avocado_v2:qvd_03300": {
-  "name": "Enigmatic Berry",
-  "kana": "エニグマティク・ベリー",
   "missing": []
  },
  "avocado_v2:qvd_03311": {
@@ -899,49 +629,14 @@
   "kana": "パクユールヤー・ルート",
   "missing": []
  },
- "avocado_v2:qvd_03323": {
-  "name": "Zany Bauble",
-  "kana": "ゼイニー・ボバル",
-  "missing": []
- },
- "avocado_v2:qvd_03373": {
-  "name": "Charged Coil",
-  "kana": "チャルジド・コイル",
-  "missing": []
- },
- "avocado_v2:qvd_03450": {
-  "name": "Businesslike Badge",
-  "kana": "ビズニスライク・バジ",
-  "missing": []
- },
  "avocado_v2:qvd_03476": {
   "name": "Moody Archway",
   "kana": "ムーディー・アルチウェイ",
   "missing": []
  },
- "avocado_v2:qvd_03487": {
-  "name": "Gruff Wrench",
-  "kana": "グラフ・レンチ",
-  "missing": []
- },
- "avocado_v2:qvd_03610": {
-  "name": "Quaint Snowglobe",
-  "kana": "クウェイント・スノウグロウブ",
-  "missing": []
- },
  "avocado_v2:qvd_03616": {
   "name": "Austere Cornerstone",
   "kana": "オースティル・コルナーストウン",
-  "missing": []
- },
- "avocado_v2:qvd_03619": {
-  "name": "Soft Husk",
-  "kana": "サフト・ハスク",
-  "missing": []
- },
- "avocado_v2:qvd_03627": {
-  "name": "Merry Seesaw",
-  "kana": "メリー・シーソ",
   "missing": []
  },
  "avocado_v2:qvd_03641": {
@@ -952,11 +647,6 @@
  "avocado_v2:qvd_03697": {
   "name": "Genteel Sleeve",
   "kana": "ジェンティール・スリーヴ",
-  "missing": []
- },
- "avocado_v2:qvd_03716": {
-  "name": "Blithe Ladle",
-  "kana": "ブライズ・レイダル",
   "missing": []
  },
  "avocado_v2:qvd_03723": {
@@ -972,11 +662,6 @@
  "avocado_v2:qvd_03765": {
   "name": "Sedate Bolster",
   "kana": "シデイト・ボウルスター",
-  "missing": []
- },
- "avocado_v2:qvd_03766": {
-  "name": "Sweet Plate",
-  "kana": "スウィート・プレイト",
   "missing": []
  },
  "avocado_v2:qvd_03822": {
@@ -1009,11 +694,6 @@
   "kana": "シンシル・カプ",
   "missing": []
  },
- "avocado_v2:qvd_04027": {
-  "name": "Buoyant Rattle",
-  "kana": "ボイアント・ラタル",
-  "missing": []
- },
  "avocado_v2:qvd_04044": {
   "name": "Charming Button",
   "kana": "チャルミング・バタン",
@@ -1024,11 +704,6 @@
   "kana": "ペイシャント・ヌク",
   "missing": []
  },
- "avocado_v2:qvd_04055": {
-  "name": "Sociable Bead",
-  "kana": "ソウシャバル・ビード",
-  "missing": []
- },
  "avocado_v2:qvd_04066": {
   "name": "Puckish Ukulele",
   "kana": "パキシュ・ユーカレイリー",
@@ -1037,11 +712,6 @@
  "avocado_v2:qvd_04129": {
   "name": "Spare Nail",
   "kana": "スペル・ネイル",
-  "missing": []
- },
- "avocado_v2:qvd_04161": {
-  "name": "Steadfast Latch",
-  "kana": "ステドファスト・ラチ",
   "missing": []
  },
  "avocado_v2:qvd_04170": {
@@ -1059,24 +729,9 @@
   "kana": "インスクルータバル・ヴォルト",
   "missing": []
  },
- "avocado_v2:qvd_04355": {
-  "name": "Ardent Twig",
-  "kana": "アルダント・トウィグ",
-  "missing": []
- },
- "avocado_v2:qvd_04433": {
-  "name": "Soothing Hammock",
-  "kana": "スージング・ハマク",
-  "missing": []
- },
  "avocado_v2:qvd_04441": {
   "name": "Playful Trombone",
   "kana": "プレイファル・トラムボウン",
-  "missing": []
- },
- "avocado_v2:qvd_04541": {
-  "name": "Nurturing Pitcher",
-  "kana": "ナーチャーイング・ピチャー",
   "missing": []
  },
  "avocado_v2:qvd_04565": {
@@ -1089,16 +744,6 @@
   "kana": "ステイトリー・ドウム",
   "missing": []
  },
- "avocado_v2:qvd_04573": {
-  "name": "Bookish Page",
-  "kana": "ブキシュ・ペイジ",
-  "missing": []
- },
- "avocado_v2:qvd_04581": {
-  "name": "Exacting Baton",
-  "kana": "イグザクティング・バタン",
-  "missing": []
- },
  "avocado_v2:qvd_04648": {
   "name": "Offbeat Bobbin",
   "kana": "オーフビート・ババン",
@@ -1109,16 +754,6 @@
   "kana": "リーアシュリング・ペラシュート",
   "missing": []
  },
- "avocado_v2:qvd_04656": {
-  "name": "Charismatic Matchstick",
-  "kana": "ケリズマティク・マチスティク",
-  "missing": []
- },
- "avocado_v2:qvd_04660": {
-  "name": "Theatrical Banner",
-  "kana": "シーアトリカル・バナー",
-  "missing": []
- },
  "avocado_v2:qvd_04673": {
   "name": "Dreamy Reef",
   "kana": "ドリーミー・リーフ",
@@ -1127,11 +762,6 @@
  "avocado_v2:qvd_04804": {
   "name": "Fizzy Bicycle",
   "kana": "フィジー・バイシカル",
-  "missing": []
- },
- "avocado_v2:qvd_04854": {
-  "name": "Ardent Comb",
-  "kana": "アルダント・コウム",
   "missing": []
  },
  "avocado_v2:qvd_04873": {
@@ -1149,19 +779,9 @@
   "kana": "ビーミング・クレイト",
   "missing": []
  },
- "avocado_v2:vd2_brittle_fan": {
-  "name": "Discerning Vase",
-  "kana": "ディサーニング・ヴェイス",
-  "missing": []
- },
  "avocado_v2:vd2_quivering_kettle": {
   "name": "Stony Kettle",
   "kana": "ストウニー・ケタル",
-  "missing": []
- },
- "avocado_v2:vd2_restless_pinwheel": {
-  "name": "Flustered Pinwheel",
-  "kana": "フラスタード・ピンウィール",
   "missing": []
  },
  "avocado_v2:vd2_smoky_teacup": {
@@ -1184,21 +804,6 @@
   "kana": "イレヴァーアント・ウェザーヴェイン",
   "missing": []
  },
- "avocado_v2:vd2_jovial_drum": {
-  "name": "Warmhearted Bandstand",
-  "kana": "ウォルムハルタド・バンドスタンド",
-  "missing": []
- },
- "avocado_v2:vd2_dry_tambour": {
-  "name": "Dry Tambour",
-  "kana": "ドライ・タムボウアー",
-  "missing": []
- },
- "avocado_v2:vd2_wandering_hammock": {
-  "name": "Wandering Hammock",
-  "kana": "ワンダーイング・ハマク",
-  "missing": []
- },
  "avocado_v2:vd2_firm_sandpaper": {
   "name": "Grudging Sandpaper",
   "kana": "グラジング・サンドペイパー",
@@ -1209,19 +814,9 @@
   "kana": "アナメイティド・シムバル",
   "missing": []
  },
- "avocado_v2:vd2_dusky_tambourine": {
-  "name": "Skittish Popcorn",
-  "kana": "スキティシュ・パプコルン",
-  "missing": []
- },
  "avocado_v2:vd2_brassy_barrel": {
   "name": "Boisterous Barrel",
   "kana": "ボイスターアス・バラル",
-  "missing": []
- },
- "avocado_v2:vd2_chipper_teapot": {
-  "name": "Bustling Teapot",
-  "kana": "バサリング・ティーパト",
   "missing": []
  },
  "avocado_v2:vd2_quirky_basket": {
@@ -1264,11 +859,6 @@
   "kana": "キーン・フルート",
   "missing": []
  },
- "avocado_v2:vd2_bright_thistle": {
-  "name": "Candid Thistle",
-  "kana": "カンダド・シサル",
-  "missing": []
- },
  "avocado_v2:vd2_hopeful_oar": {
   "name": "Pleased Oar",
   "kana": "プリーズド・オール",
@@ -1284,16 +874,6 @@
   "kana": "カレクタド・ペナント",
   "missing": []
  },
- "avocado_v2:vd2_fierce_whistle": {
-  "name": "Protective Gatepost",
-  "kana": "プラテクティヴ・ゲイトポウスト",
-  "missing": []
- },
- "avocado_v2:vd2_gentle_balloon": {
-  "name": "Reassuring Balloon",
-  "kana": "リーアシュリング・バルーン",
-  "missing": []
- },
  "avocado_v2:vd2_suave_cello": {
   "name": "Astonished Cello",
   "kana": "アスタニシュト・チェロウ",
@@ -1307,11 +887,6 @@
  "avocado_v2:vd2_curious_sandal": {
   "name": "Pondering Sandal",
   "kana": "パンダーイング・サンダル",
-  "missing": []
- },
- "avocado_v2:vd2_dry_fencepost": {
-  "name": "Sniffy Fencepost",
-  "kana": "スニフィー・フェンスポウスト",
   "missing": []
  },
  "avocado_v2:vd2_grounded_hearth": {
@@ -1334,19 +909,9 @@
   "kana": "カンサーンド・ランターン",
   "missing": []
  },
- "avocado_v2:vd2_bristly_pinecone": {
-  "name": "Melodramatic Pinecone",
-  "kana": "メラドラマティク・パインコウン",
-  "missing": []
- },
  "avocado_v2:vd2_giddy_bubble": {
   "name": "Giddy Bubble",
   "kana": "ギディー・ババル",
-  "missing": []
- },
- "avocado_v2:vd2_playful_moon": {
-  "name": "Content Moon",
-  "kana": "カンテント・ムーン",
   "missing": []
  },
  "avocado_v2:vd2_cool_drum": {
@@ -1367,11 +932,6 @@
  "avocado_v2:vd2_gleeful_tuba": {
   "name": "Chortling Tuba",
   "kana": "チョルタリング・トゥーバ",
-  "missing": []
- },
- "avocado_v2:vd2_grand_teakettle": {
-  "name": "Majestic Throne",
-  "kana": "マジェスティク・スロウン",
   "missing": []
  },
  "avocado_v2:vd2_wry_thimble": {
@@ -1409,11 +969,6 @@
   "kana": "レスティヴ・マラカ",
   "missing": []
  },
- "avocado_v2:vd2_poised_ripple": {
-  "name": "Collected Ripple",
-  "kana": "カレクタド・リパル",
-  "missing": []
- },
  "avocado_v2:vd2_confident_toolbox": {
   "name": "Assured Toolbox",
   "kana": "アシュルド・トゥールボクス",
@@ -1442,11 +997,6 @@
  "avocado_v2:vd2_wry_boulder": {
   "name": "Quippy Boulder",
   "kana": "クイッピー・ボウルダー",
-  "missing": []
- },
- "avocado_v2:vd2_muted_puddle": {
-  "name": "Wary Cellar",
-  "kana": "ウェリー・セラー",
   "missing": []
  },
  "avocado_v2:vd2_tender_moon": {
@@ -1484,11 +1034,6 @@
   "kana": "プリーズド・タウアー",
   "missing": []
  },
- "avocado_v2:vd2_exuberant_chime": {
-  "name": "Bouncy Confetti",
-  "kana": "バウンシー・カンフェティー",
-  "missing": []
- },
  "avocado_v2:vd2_coy_buckle": {
   "name": "Droll Buckle",
   "kana": "ドロウル・バカル",
@@ -1504,16 +1049,6 @@
   "kana": "カムファーティング・ストリーブク",
   "missing": []
  },
- "avocado_v2:vd2_careful_mountain": {
-  "name": "Careful Mountain",
-  "kana": "ケルファル・マウンタン",
-  "missing": []
- },
- "avocado_v2:vd2_rumbling_gate": {
-  "name": "Rumbling Gate",
-  "kana": "ラムバリング・ゲイト",
-  "missing": []
- },
  "avocado_v2:vd2_resolute_banner": {
   "name": "Resolute Banner",
   "kana": "レザルート・バナー",
@@ -1522,16 +1057,6 @@
  "avocado_v2:vd2_shy_bog": {
   "name": "Shy Marsh",
   "kana": "シャイ・マルシュ",
-  "missing": []
- },
- "avocado_v2:vd2_smiling_trunk": {
-  "name": "Smiling Trunk",
-  "kana": "スマイリング・トラングク",
-  "missing": []
- },
- "avocado_v2:vd2_coaxing_seashell": {
-  "name": "Coaxing Seashell",
-  "kana": "コウクシング・シーシェル",
   "missing": []
  },
  "avocado_v2:vd2_wily_coin": {
@@ -1549,24 +1074,9 @@
   "kana": "ディリバーアト・ピラー",
   "missing": []
  },
- "avocado_v2:vd2_fiery_throne": {
-  "name": "Roused Throne",
-  "kana": "ラウズド・スロウン",
-  "missing": []
- },
  "avocado_v2:vd2_fierce_sparkler": {
   "name": "Spirited Banner",
   "kana": "スピリティド・バナー",
-  "missing": []
- },
- "avocado_v2:vd2_weathered_rope": {
-  "name": "Salted Rope",
-  "kana": "ソルティド・ロウプ",
-  "missing": []
- },
- "avocado_v2:vd2_steady_rudder": {
-  "name": "Certain Rudder",
-  "kana": "サータン・ラダー",
   "missing": []
  },
  "avocado_v2:vd2_booming_cask": {
@@ -1574,24 +1084,9 @@
   "kana": "ボウルド・バラル",
   "missing": []
  },
- "avocado_v2:vd2_gleeful_sail": {
-  "name": "Gleeful Sail",
-  "kana": "グリーファル・セイル",
-  "missing": []
- },
- "avocado_v2:vd2_indignant_ladle": {
-  "name": "Vexed Ladle",
-  "kana": "ヴェクスト・レイダル",
-  "missing": []
- },
  "avocado_v2:vd2_playful_mast": {
   "name": "Impish Mast",
   "kana": "イムピシュ・マスト",
-  "missing": []
- },
- "avocado_v2:vd2_polished_icicle": {
-  "name": "Amused Icicle",
-  "kana": "アムユーズド・アイシカル",
   "missing": []
  },
  "avocado_v2:vd2_playful_broom": {
@@ -1599,19 +1094,9 @@
   "kana": "ローギッシュ・ブルーム",
   "missing": []
  },
- "avocado_v2:pirate-1": {
-  "name": "Swashbuckling Helm",
-  "kana": "スワシュバクリング・ヘルム",
-  "missing": []
- },
  "avocado_v2:pirate-2": {
   "name": "Robust Fiddle",
   "kana": "ロウバスト・フィダル",
-  "missing": []
- },
- "avocado_v2:pirate-3": {
-  "name": "Gruff Anchor",
-  "kana": "グラフ・アングカー",
   "missing": []
  },
  "avocado_v2:pirate-5": {
@@ -1624,19 +1109,9 @@
   "kana": "デリング・スクウォル",
   "missing": []
  },
- "avocado_v2:pirate-7": {
-  "name": "Rollicking Barrel",
-  "kana": "ラリキング・バラル",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0033_v068_28k_g5k": {
   "name": "Abashed Blossom",
   "kana": "アバシュト・ブラサム",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0447_v068_28k_g5k": {
-  "name": "Affectionate Suitcase",
-  "kana": "アフェクシャナト・スートケイス",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep500_0068_v068_28k_g5k": {
@@ -1652,11 +1127,6 @@
  "avocado_v2:vd2_r8_rep1k_0288_v068_28k_g5k": {
   "name": "Hesitant Hallway",
   "kana": "ヘジタント・ホルウェイ",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0477_v068_28k_g5k": {
-  "name": "Animated Petal",
-  "kana": "アナメイティド・ペタル",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep5k_2749_v068_28k_g5k": {
@@ -1684,11 +1154,6 @@
   "kana": "アヴァド・チムニー",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0077_v068_28k_g5k": {
-  "name": "Awestruck Kettle",
-  "kana": "アストラク・ケタル",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_a008_v068_28k_g5k": {
   "name": "Baffled Firework",
   "kana": "バファルド・ファイルワーク",
@@ -1704,29 +1169,9 @@
   "kana": "ガルダド・テイバル",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0199_v068_28k_g5k": {
-  "name": "Irked Thistle",
-  "kana": "アークト・シサル",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0777_v068_28k_g5k": {
-  "name": "Benevolent Raindrop",
-  "kana": "バネヴァラント・レインドラプ",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0351_v068_28k_g5k": {
-  "name": "Operatic Door",
-  "kana": "アパーアティク・ドル",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0109_v068_28k_g5k": {
   "name": "Ruffled Firecracker",
   "kana": "ラファルド・ファイアークラカー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_a025_v068_28k_g5k": {
-  "name": "Blissful Armchair",
-  "kana": "ブリスファル・アルムチェル",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k": {
@@ -1744,11 +1189,6 @@
   "kana": "バウンディング・カーアント",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0532_v068_28k_g5k": {
-  "name": "Grumbling Bench",
-  "kana": "グラムバリング・ベンチ",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0249_v068_28k_g5k": {
   "name": "Bright Petal",
   "kana": "ブライト・ペタル",
@@ -1759,11 +1199,6 @@
   "kana": "ブリスク・ベンチ",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_a006_v068_28k_g5k": {
-  "name": "Opinionated Hull",
-  "kana": "アピンヤネイティド・ハル",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0175_v068_28k_g5k": {
   "name": "Disapproving Raft",
   "kana": "ディサプルーヴィング・ラフト",
@@ -1772,11 +1207,6 @@
  "avocado_v2:vd2_r8_rep500_0170_v068_28k_g5k": {
   "name": "Calm Lilypad",
   "kana": "カム・リリーパド",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0024_v068_28k_g5k": {
-  "name": "Laughing Seed",
-  "kana": "ラフィング・シード",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_0191_v068_28k_g5k": {
@@ -1844,19 +1274,9 @@
   "kana": "カンテンタド・バラル",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep5k_3270_v068_28k_g5k": {
-  "name": "Assured Wheel",
-  "kana": "アシュルド・ウィール",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep5k_2997_v068_28k_g5k": {
   "name": "Protective Girder",
   "kana": "プラテクティヴ・ガーダー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0325_v068_28k_g5k": {
-  "name": "Puckish Mountain",
-  "kana": "パキシュ・マウンタン",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_0196_v068_28k_g5k": {
@@ -1894,19 +1314,9 @@
   "kana": "ディペンダバル・カバナト",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_a131_v068_28k_g5k": {
-  "name": "Breathless Rosette",
-  "kana": "ブレスラス・ラセト",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_a059_v068_28k_g5k": {
   "name": "Dogged Anchor",
   "kana": "ドグド・アングカー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0053_v068_28k_g5k": {
-  "name": "Drawling Rock",
-  "kana": "ドロルイング・ラク",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep5k_3115_v068_28k_g5k": {
@@ -1924,19 +1334,9 @@
   "kana": "ドライ・スプーン",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0258_v068_28k_g5k": {
-  "name": "Earnest Flute",
-  "kana": "アーニスト・フルート",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep5k_3330_v068_28k_g5k": {
   "name": "Diligent Inkwell",
   "kana": "ディリジャント・イングクウェル",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0073_v068_28k_g5k": {
-  "name": "Cynical Sofa",
-  "kana": "シニカル・ソウファ",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_0104_v068_28k_g5k": {
@@ -1947,11 +1347,6 @@
  "avocado_v2:vd2_r8_rep5k_2917_v068_28k_g5k": {
   "name": "Elated Wheel",
   "kana": "イレイタド・ウィール",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep500_0120_v068_28k_g5k": {
-  "name": "Eloquent Whistle",
-  "kana": "エラクワント・ウィサル",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep500_0140_v068_28k_g5k": {
@@ -1974,29 +1369,9 @@
   "kana": "ドグド・コルナーストウン",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0240_v068_28k_g5k": {
-  "name": "Fervent Coat",
-  "kana": "ファーヴァント・コウト",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0244_v068_28k_g5k": {
-  "name": "Exultant Sunflower",
-  "kana": "イグザルタント・サンフラウアー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0463_v068_28k_g5k": {
-  "name": "Faithful Jar",
-  "kana": "フェイスファル・ジャル",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep500_0107_v068_28k_g5k": {
   "name": "Fearful Firework",
   "kana": "フィルファル・ファイルワーク",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0339_v068_28k_g5k": {
-  "name": "Impetuous Glove",
-  "kana": "イムペチワス・グラヴ",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep500_0065_v068_28k_g5k": {
@@ -2014,34 +1389,14 @@
   "kana": "ヴェクスト・パチ",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep5k_3278_v068_28k_g5k": {
-  "name": "Forthright Stove",
-  "kana": "フォルスライト・ストウヴ",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_a041_v068_28k_g5k": {
   "name": "Frank Windchime",
   "kana": "フラングク・ウィンドチャイム",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep5k_3130_v068_28k_g5k": {
-  "name": "Understanding Tower",
-  "kana": "アンダースタンディング・タウアー",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0021_v068_28k_g5k": {
   "name": "Bemused Bowl",
   "kana": "ビムユーズド・ボウル",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0007_v068_28k_g5k": {
-  "name": "Gentle Seed",
-  "kana": "ジェンタル・シード",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0147_v068_28k_g5k": {
-  "name": "Gleeful Pillow",
-  "kana": "グリーファル・ピロウ",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep500_0015_v068_28k_g5k": {
@@ -2064,11 +1419,6 @@
   "kana": "ストンチ・ブラサム",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0369_v068_28k_g5k": {
-  "name": "Grounded Cup",
-  "kana": "グラウンディド・カプ",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0032_v068_28k_g5k": {
   "name": "Grousing Kettle",
   "kana": "グラウシング・ケタル",
@@ -2077,11 +1427,6 @@
  "avocado_v2:vd2_r8_rep1k_a012_v068_28k_g5k": {
   "name": "Sheepish Wheel",
   "kana": "シーピシュ・ウィール",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_a078_v068_28k_g5k": {
-  "name": "Apologetic Shelf",
-  "kana": "アパラジェティク・シェルフ",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_0606_v068_28k_g5k": {
@@ -2094,11 +1439,6 @@
   "kana": "ハルトフェルト・レインドラプ",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0103_v068_28k_g5k": {
-  "name": "Heartwarming Saucer",
-  "kana": "ハルトウォルミング・ソサー",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0682_v068_28k_g5k": {
   "name": "Buoyant Chimney",
   "kana": "ボイアント・チムニー",
@@ -2109,34 +1449,14 @@
   "kana": "アナスト・ログ",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep500_a021_v068_28k_g5k": {
-  "name": "Stalwart Trunk",
-  "kana": "ストルワート・トラングク",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep5k_2873_v068_28k_g5k": {
   "name": "Bantering Oak",
   "kana": "バンターイング・オウク",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0557_v068_28k_g5k": {
-  "name": "Humorous River",
-  "kana": "ユーマーアス・リヴァー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_a045_v068_28k_g5k": {
-  "name": "Immovable Feather",
-  "kana": "イムーヴァバル・フェザー",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep5k_3220_v068_28k_g5k": {
   "name": "Impassioned Rudder",
   "kana": "イムパシャンド・ラダー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_a030_v068_28k_g5k": {
-  "name": "Scandalized Fan",
-  "kana": "スカンダライズド・ファン",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_0212_v068_28k_g5k": {
@@ -2152,16 +1472,6 @@
  "avocado_v2:vd2_r8_rep1k_0039_v068_28k_g5k": {
   "name": "Startled Scroll",
   "kana": "スタルタルド・スクロウル",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0246_v068_28k_g5k": {
-  "name": "Jocular Streamer",
-  "kana": "ジャクヤラー・ストリーマー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0219_v068_28k_g5k": {
-  "name": "Joking Mountain",
-  "kana": "ジョウキング・マウンタン",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_0347_v068_28k_g5k": {
@@ -2184,11 +1494,6 @@
   "kana": "ジューバラント・タウアー",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep500_a014_v068_28k_g5k": {
-  "name": "Precise Popcorn",
-  "kana": "プリサイス・パプコルン",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep500_0031_v068_28k_g5k": {
   "name": "Keen Well",
   "kana": "キーン・ウェル",
@@ -2202,11 +1507,6 @@
  "avocado_v2:vd2_r8_rep1k_0006_v068_28k_g5k": {
   "name": "Placid Barrel",
   "kana": "プラサド・バラル",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep5k_3363_v068_28k_g5k": {
-  "name": "Laconic Nook",
-  "kana": "ラカニク・ヌク",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep500_0038_v068_28k_g5k": {
@@ -2227,26 +1527,6 @@
  "avocado_v2:vd2_r8_rep1k_0377_v068_28k_g5k": {
   "name": "Lighthearted Balloon",
   "kana": "ライトハルティド・バルーン",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0392_v068_28k_g5k": {
-  "name": "Affectionate Bench",
-  "kana": "アフェクシャナト・ベンチ",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0270_v068_28k_g5k": {
-  "name": "Droll Blanket",
-  "kana": "ドロウル・ブラングカト",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep500_0453_v068_28k_g5k": {
-  "name": "Measured River",
-  "kana": "メジャード・リヴァー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0276_v068_28k_g5k": {
-  "name": "Merry Lantern",
-  "kana": "メリー・ランターン",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep5k_2624_v068_28k_g5k": {
@@ -2294,11 +1574,6 @@
   "kana": "ペンシヴ・ハル",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep5k_3420_v068_28k_g5k": {
-  "name": "Pleasant Fence",
-  "kana": "プレザント・フェンス",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0771_v068_28k_g5k": {
   "name": "Precise Harbor",
   "kana": "プリサイス・ハルバー",
@@ -2307,11 +1582,6 @@
  "avocado_v2:vd2_r8_rep5k_2875_v068_28k_g5k": {
   "name": "Wise Anchor",
   "kana": "ワイズ・アングカー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0153_v068_28k_g5k": {
-  "name": "Quivering Mug",
-  "kana": "クウィヴァーイング・マグ",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep5k_3320_v068_28k_g5k": {
@@ -2334,19 +1604,9 @@
   "kana": "ナーヴァス・ウィク",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep500_0125_v068_28k_g5k": {
-  "name": "Reserved Bench",
-  "kana": "リザーヴド・ベンチ",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep5k_2670_v068_28k_g5k": {
   "name": "Sympathetic Toffee",
   "kana": "シムパセティク・タフィー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0382_v068_28k_g5k": {
-  "name": "Genial Tugboat",
-  "kana": "ジーンヤル・タグボウト",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep500_0102_v068_28k_g5k": {
@@ -2374,11 +1634,6 @@
   "kana": "カニー・テイバル",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep5k_3085_v068_28k_g5k": {
-  "name": "Settled Kiln",
-  "kana": "セタルド・キルン",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0543_v068_28k_g5k": {
   "name": "Sanguine Bell",
   "kana": "サンググウィン・ベル",
@@ -2392,11 +1647,6 @@
  "avocado_v2:vd2_r8_rep500_0022_v068_28k_g5k": {
   "name": "Aloof Canoe",
   "kana": "アルーフ・カヌー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0009_v068_28k_g5k": {
-  "name": "Serene Leaf",
-  "kana": "サーイーン・リーフ",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_0506_v068_28k_g5k": {
@@ -2429,11 +1679,6 @@
   "kana": "ドウティング・ボウト",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep5k_2803_v068_28k_g5k": {
-  "name": "Skipping Pebble",
-  "kana": "スキピング・ペバル",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0856_v068_28k_g5k": {
   "name": "Smug Cork",
   "kana": "スマグ・コルク",
@@ -2449,34 +1694,9 @@
   "kana": "カンテンタド・ソウファ",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep500_0484_v068_28k_g5k": {
-  "name": "Openhearted Locket",
-  "kana": "オウパンハルタド・ラキト",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0267_v068_28k_g5k": {
-  "name": "Forthright Doorway",
-  "kana": "フォルスライト・ドルウェイ",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep5k_2644_v068_28k_g5k": {
-  "name": "Softhearted Dewdrop",
-  "kana": "サフトハルタド・ドードラプ",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep5k_3492_v068_28k_g5k": {
-  "name": "Sparkling Whistle",
-  "kana": "スパルクリング・ウィサル",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep5k_2817_v068_28k_g5k": {
   "name": "Spry Quarry",
   "kana": "スプライ・クウォリー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_a134_v068_28k_g5k": {
-  "name": "Staccato Rosette",
-  "kana": "スタカトウ・ラセト",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_a089_v068_28k_g5k": {
@@ -2489,11 +1709,6 @@
   "kana": "ワンダーズトラク・オール",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0208_v068_28k_g5k": {
-  "name": "Startled Patch",
-  "kana": "スタルタルド・パチ",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_a009_v068_28k_g5k": {
   "name": "Wary Drawbridge",
   "kana": "ウェリー・ドロブリジ",
@@ -2502,11 +1717,6 @@
  "avocado_v2:vd2_r8_rep1k_0361_v068_28k_g5k": {
   "name": "Prickly Bench",
   "kana": "プリクリー・ベンチ",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0394_v068_28k_g5k": {
-  "name": "Irked Headland",
-  "kana": "アークト・ヘドランド",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep5k_2841_v068_28k_g5k": {
@@ -2524,11 +1734,6 @@
   "kana": "サクシングクト・ヴォルト",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0709_v068_28k_g5k": {
-  "name": "Caring Feather",
-  "kana": "ケリング・フェザー",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_a013_v068_28k_g5k": {
   "name": "Sunny Chimney",
   "kana": "サニー・チムニー",
@@ -2544,16 +1749,6 @@
   "kana": "チャティー・ベル",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep5k_2774_v068_28k_g5k": {
-  "name": "Grand Wheel",
-  "kana": "グランド・ウィール",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep5k_3083_v068_28k_g5k": {
-  "name": "Rousing Rosette",
-  "kana": "ラウジング・ラセト",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep5k_3469_v068_28k_g5k": {
   "name": "Tender Petal",
   "kana": "テンダー・ペタル",
@@ -2564,24 +1759,9 @@
   "kana": "タース・ボウルダー",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0083_v068_28k_g5k": {
-  "name": "Consoling Pillow",
-  "kana": "カンソウリング・ピロウ",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0757_v068_28k_g5k": {
-  "name": "Tickled Button",
-  "kana": "ティカルド・バタン",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_a126_v068_28k_g5k": {
   "name": "Trembling Firework",
   "kana": "トレムバリング・ファイルワーク",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0490_v068_28k_g5k": {
-  "name": "Quizzical Thistle",
-  "kana": "クウィザカル・シサル",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep5k_2746_v068_28k_g5k": {
@@ -2602,11 +1782,6 @@
  "avocado_v2:vd2_r8_rep1k_a038_v068_28k_g5k": {
   "name": "Flustered Key",
   "kana": "フラスタード・キー",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_0821_v068_28k_g5k": {
-  "name": "Sage Whistle",
-  "kana": "セイジ・ウィサル",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep1k_0121_v068_28k_g5k": {
@@ -2634,24 +1809,9 @@
   "kana": "シデイト・フェンス",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0835_v068_28k_g5k": {
-  "name": "Earnest Candle",
-  "kana": "アーニスト・カンダル",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep1k_0198_v068_28k_g5k": {
   "name": "Wary Doorway",
   "kana": "ウェリー・ドルウェイ",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_a001_v068_28k_g5k": {
-  "name": "Wholehearted Thimble",
-  "kana": "ホウルハルティド・シムバル",
-  "missing": []
- },
- "avocado_v2:vd2_r8_rep1k_a029_v068_28k_g5k": {
-  "name": "Whooping Tower",
-  "kana": "ウーピング・タウアー",
   "missing": []
  },
  "avocado_v2:vd2_r8_rep5k_2740_v068_28k_g5k": {
@@ -2664,11 +1824,6 @@
   "kana": "ゼラス・ハルバー",
   "missing": []
  },
- "avocado_v2:vd2_r8_rep1k_0634_v068_28k_g5k": {
-  "name": "Zestful Boulder",
-  "kana": "ゼストファル・ボウルダー",
-  "missing": []
- },
  "avocado_v2:vd2_r8_rep5k_3072_v068_28k_g5k": {
   "name": "Zingy Skillet",
   "kana": "ジンギー・スキラト",
@@ -2677,16 +1832,6 @@
  "avocado_v2:vd2_r8_rep1k_0424_v068_28k_g5k": {
   "name": "Zippy Bell",
   "kana": "ジピー・ベル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep500_0101_v068_28k_g5k": {
-  "name": "Cool Chimney",
-  "kana": "クール・チムニー",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep500_0182_v068_28k_g5k": {
-  "name": "Enquiring Locket",
-  "kana": "エンクワイアリング・ラキト",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep500_0193_v068_28k_g5k": {
@@ -2717,16 +1862,6 @@
  "avocado_v2:vd2_r82_rep500_0211_v068_28k_g5k": {
   "name": "Jittery Raindrop",
   "kana": "ジターイー・レインドラプ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep500_0219_v068_28k_g5k": {
-  "name": "Hasty Clothespin",
-  "kana": "ヘイスティー・クロウズズピン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep500_0236_v068_28k_g5k": {
-  "name": "Guarded Cushion",
-  "kana": "ガルダド・クシャン",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep500_0293_v068_28k_g5k": {
@@ -2764,19 +1899,9 @@
   "kana": "サムバー・クレイト",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep500_0476_v068_28k_g5k": {
-  "name": "Chipper Kazoo",
-  "kana": "チパー・カズー",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep500_a001_v068_28k_g5k": {
   "name": "Weary Driftwood",
   "kana": "ウィリー・ドリフトウド",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep500_a005_v068_28k_g5k": {
-  "name": "Stalwart Trumpet",
-  "kana": "ストルワート・トラムパト",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep500_a007_v068_28k_g5k": {
@@ -2814,34 +1939,9 @@
   "kana": "ミフト・ハルマニカ",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0030_v068_28k_g5k": {
-  "name": "Homespun Mug",
-  "kana": "ホウムスパン・マグ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0037_v068_28k_g5k": {
-  "name": "Dignified Piano",
-  "kana": "ディグナファイド・ピーアノウ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0038_v068_28k_g5k": {
-  "name": "Warmhearted Banjo",
-  "kana": "ウォルムハルタド・バンジョウ",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0040_v068_28k_g5k": {
   "name": "Steadfast Fencepost",
   "kana": "ステドファスト・フェンスポウスト",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0048_v068_28k_g5k": {
-  "name": "Speedy Scooter",
-  "kana": "スピーディー・スクーター",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0051_v068_28k_g5k": {
-  "name": "Hardy Pine",
-  "kana": "ハルディー・パイン",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0058_v068_28k_g5k": {
@@ -2854,11 +1954,6 @@
   "kana": "シンシル・バルン",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0065_v068_28k_g5k": {
-  "name": "Prankish Sparkler",
-  "kana": "プラングクイシュ・スパークラー",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0066_v068_28k_g5k": {
   "name": "Rattled Trombone",
   "kana": "ラタルド・トラムボウン",
@@ -2869,11 +1964,6 @@
   "kana": "シーアトリカル・ゴング",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0077_v068_28k_g5k": {
-  "name": "Earnest Brick",
-  "kana": "アーニスト・ブリク",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0081_v068_28k_g5k": {
   "name": "Puzzled Walnut",
   "kana": "パザルド・ウォルナト",
@@ -2882,11 +1972,6 @@
  "avocado_v2:vd2_r82_rep5k_0087_v068_28k_g5k": {
   "name": "Defiant Cobblestone",
   "kana": "ディファイアント・カバルストウン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0088_v068_28k_g5k": {
-  "name": "Disapproving Casserole",
-  "kana": "ディサプルーヴィング・カサーオウル",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0094_v068_28k_g5k": {
@@ -2919,29 +2004,9 @@
   "kana": "メロウ・サーアプ",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0135_v068_28k_g5k": {
-  "name": "Kindhearted Hammock",
-  "kana": "カインドハルタド・ハマク",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0136_v068_28k_g5k": {
   "name": "Tenacious Megaphone",
   "kana": "タネイシャス・メガフォウン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0139_v068_28k_g5k": {
-  "name": "Bashful Bubble",
-  "kana": "バシュファル・ババル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0141_v068_28k_g5k": {
-  "name": "Tireless Pendulum",
-  "kana": "タイアーラス・ペンジャラム",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0142_v068_28k_g5k": {
-  "name": "Starstruck Bucket",
-  "kana": "スタルストラク・バカト",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0145_v068_28k_g5k": {
@@ -2959,24 +2024,9 @@
   "kana": "ウィムジカル・パンケイク",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0160_v068_28k_g5k": {
-  "name": "Timid Umbrella",
-  "kana": "ティミド・アムブレラ",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0161_v068_28k_g5k": {
   "name": "Seasoned Saddle",
   "kana": "シーザンド・サダル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0166_v068_28k_g5k": {
-  "name": "Suave Deckchair",
-  "kana": "スワヴ・デクチェル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0167_v068_28k_g5k": {
-  "name": "Patient Colander",
-  "kana": "ペイシャント・カランダー",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0170_v068_28k_g5k": {
@@ -2987,16 +2037,6 @@
  "avocado_v2:vd2_r82_rep5k_0172_v068_28k_g5k": {
   "name": "Dramatic Thundercloud",
   "kana": "ドラマティク・サンダークラウド",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0173_v068_28k_g5k": {
-  "name": "Eager Bonfire",
-  "kana": "イーガー・バンファイアー",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0179_v068_28k_g5k": {
-  "name": "Eager Trampoline",
-  "kana": "イーガー・トラムパリーン",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0180_v068_28k_g5k": {
@@ -3032,11 +2072,6 @@
  "avocado_v2:vd2_r82_rep5k_0240_v068_28k_g5k": {
   "name": "Stubborn Kettledrum",
   "kana": "スタバーン・ケタルドラム",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0244_v068_28k_g5k": {
-  "name": "Confident Smokehouse",
-  "kana": "カンファダント・スモウクハウス",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0254_v068_28k_g5k": {
@@ -3089,24 +2124,9 @@
   "kana": "ピークト・トラムボウン",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0364_v068_28k_g5k": {
-  "name": "Decisive Skillet",
-  "kana": "ディサイシヴ・スキラト",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0368_v068_28k_g5k": {
   "name": "Grateful Pecan",
   "kana": "グレイトファル・パカン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0370_v068_28k_g5k": {
-  "name": "Loyal Toffee",
-  "kana": "ロイアル・タフィー",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0374_v068_28k_g5k": {
-  "name": "Flustered Button",
-  "kana": "フラスタード・バタン",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0382_v068_28k_g5k": {
@@ -3124,44 +2144,14 @@
   "kana": "プレインスポウカン・クレラネト",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0394_v068_28k_g5k": {
-  "name": "Exuberant Streamer",
-  "kana": "イグズーバーアント・ストリーマー",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0395_v068_28k_g5k": {
-  "name": "Precise Hatstand",
-  "kana": "プリサイス・ハトスタンド",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0399_v068_28k_g5k": {
   "name": "Fascinated Glockenspiel",
   "kana": "ファサネイタド・グラカンスピール",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0400_v068_28k_g5k": {
-  "name": "Lively Timpani",
-  "kana": "ライヴリー・ティムパニー",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0402_v068_28k_g5k": {
-  "name": "Plucky Piccolo",
-  "kana": "プラキー・ピカロウ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0404_v068_28k_g5k": {
-  "name": "Bewildered Seashell",
-  "kana": "ビウィルダード・シーシェル",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0407_v068_28k_g5k": {
   "name": "Affronted Dewdrop",
   "kana": "アフランティド・ドードラプ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0408_v068_28k_g5k": {
-  "name": "Wonderstruck Sweater",
-  "kana": "ワンダーズトラク・スウェター",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0409_v068_28k_g5k": {
@@ -3172,21 +2162,6 @@
  "avocado_v2:vd2_r82_rep5k_0410_v068_28k_g5k": {
   "name": "Gleeful Truffle",
   "kana": "グリーファル・トラファル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0417_v068_28k_g5k": {
-  "name": "Softhearted Muffin",
-  "kana": "サフトハルタド・マファン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0420_v068_28k_g5k": {
-  "name": "Ironic Bramble",
-  "kana": "アイラニク・ブラムバル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0421_v068_28k_g5k": {
-  "name": "Expressive Candelabra",
-  "kana": "イクスプレシヴ・カンダラブラ",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0422_v068_28k_g5k": {
@@ -3234,49 +2209,9 @@
   "kana": "カムパシャナト・ハンドベル",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0454_v068_28k_g5k": {
-  "name": "Loyal Lifebuoy",
-  "kana": "ロイアル・ライフブーイー",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0490_v068_28k_g5k": {
-  "name": "Buoyant Trampoline",
-  "kana": "ボイアント・トラムパリーン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0492_v068_28k_g5k": {
-  "name": "Quippy Tugboat",
-  "kana": "クイッピー・タグボウト",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0497_v068_28k_g5k": {
-  "name": "Stirring Peony",
-  "kana": "スターイング・ピーアニー",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0506_v068_28k_g5k": {
   "name": "Heartfelt Oboe",
   "kana": "ハルトフェルト・オウボウ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0508_v068_28k_g5k": {
-  "name": "Questioning Signpost",
-  "kana": "クウェスチャニング・サインポウスト",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0520_v068_28k_g5k": {
-  "name": "Grounded Workbench",
-  "kana": "グラウンディド・ワークベンチ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0528_v068_28k_g5k": {
-  "name": "Upbeat Sunhat",
-  "kana": "アプビート・サンハト",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0529_v068_28k_g5k": {
-  "name": "Calm Lighthouse",
-  "kana": "カム・ライトハウス",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0530_v068_28k_g5k": {
@@ -3309,11 +2244,6 @@
   "kana": "イムピシュ・タムバーイーン",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0547_v068_28k_g5k": {
-  "name": "Discerning Cymbal",
-  "kana": "ディサーニング・シムバル",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0550_v068_28k_g5k": {
   "name": "Bemused Fiddle",
   "kana": "ビムユーズド・フィダル",
@@ -3324,54 +2254,14 @@
   "kana": "アンボウド・オウク",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0557_v068_28k_g5k": {
-  "name": "Fond Flowerpot",
-  "kana": "ファンド・フラウアーパト",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0558_v068_28k_g5k": {
-  "name": "Warmhearted Armchair",
-  "kana": "ウォルムハルタド・アルムチェル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0561_v068_28k_g5k": {
-  "name": "Mystified Weathervane",
-  "kana": "ミスタファイド・ウェザーヴェイン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0566_v068_28k_g5k": {
-  "name": "Benevolent Moon",
-  "kana": "バネヴァラント・ムーン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0573_v068_28k_g5k": {
-  "name": "Kind Lime",
-  "kana": "カインド・ライム",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0574_v068_28k_g5k": {
   "name": "Composed Chessboard",
   "kana": "カムポウズド・チェスボルド",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0579_v068_28k_g5k": {
-  "name": "Certain Key",
-  "kana": "サータン・キー",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0580_v068_28k_g5k": {
   "name": "Cheery Moneybox",
   "kana": "チリー・マニーバクス",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0590_v068_28k_g5k": {
-  "name": "Cheerful Tent",
-  "kana": "チルファル・テント",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0592_v068_28k_g5k": {
-  "name": "Upstanding Firetruck",
-  "kana": "アプスタンディング・ファイアートラク",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0594_v068_28k_g5k": {
@@ -3382,11 +2272,6 @@
  "avocado_v2:vd2_r82_rep5k_0595_v068_28k_g5k": {
   "name": "Frazzled Thistle",
   "kana": "フラザルド・シサル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0597_v068_28k_g5k": {
-  "name": "Bouncy Ukulele",
-  "kana": "バウンシー・ユーカレイリー",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0598_v068_28k_g5k": {
@@ -3444,34 +2329,14 @@
   "kana": "マルヴァリング・レインドラプ",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0628_v068_28k_g5k": {
-  "name": "Fretful Haystack",
-  "kana": "フレトファル・ヘイスタク",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0629_v068_28k_g5k": {
-  "name": "Majestic Parasol",
-  "kana": "マジェスティク・ペラサル",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0631_v068_28k_g5k": {
   "name": "Thrilled Spoon",
   "kana": "スリルド・スプーン",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0654_v068_28k_g5k": {
-  "name": "Cheerful Scarf",
-  "kana": "チルファル・スカルフ",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0658_v068_28k_g5k": {
   "name": "Busy Bugle",
   "kana": "ビジー・ブユーガル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0686_v068_28k_g5k": {
-  "name": "Wholehearted Doorbell",
-  "kana": "ホウルハルティド・ドルベル",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_0701_v068_28k_g5k": {
@@ -3499,11 +2364,6 @@
   "kana": "ワーイード・ランターン",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0736_v068_28k_g5k": {
-  "name": "Attentive Key",
-  "kana": "アテンティヴ・キー",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0740_v068_28k_g5k": {
   "name": "Astonished Bell",
   "kana": "アスタニシュト・ベル",
@@ -3514,59 +2374,14 @@
   "kana": "デドパン・スカイライト",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0756_v068_28k_g5k": {
-  "name": "Buoyant Gong",
-  "kana": "ボイアント・ゴング",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0778_v068_28k_g5k": {
   "name": "Rousing Megaphone",
   "kana": "ラウジング・メガフォウン",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_0795_v068_28k_g5k": {
-  "name": "Jolly Sunbeam",
-  "kana": "ジャリー・サンビーム",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_0845_v068_28k_g5k": {
-  "name": "Grinning Dewdrop",
-  "kana": "グリニング・ドードラプ",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_0985_v068_28k_g5k": {
   "name": "Tenderhearted Sweater",
   "kana": "テンダーハルタド・スウェター",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_1000_v068_28k_g5k": {
-  "name": "Willing Toolbelt",
-  "kana": "ウィリング・トゥールベルト",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_1019_v068_28k_g5k": {
-  "name": "Industrious Sandpaper",
-  "kana": "インダストリーアス・サンドペイパー",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_1063_v068_28k_g5k": {
-  "name": "Astonished Hinge",
-  "kana": "アスタニシュト・ヒンジ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_1083_v068_28k_g5k": {
-  "name": "Effervescent Barn",
-  "kana": "エファーヴェサント・バルン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_1084_v068_28k_g5k": {
-  "name": "Wonderstruck Marble",
-  "kana": "ワンダーズトラク・マルバル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_1091_v068_28k_g5k": {
-  "name": "Refined Globe",
-  "kana": "ラファインド・グロウブ",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_1095_v068_28k_g5k": {
@@ -3584,19 +2399,9 @@
   "kana": "ディスクリート・ヴェイス",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_1391_v068_28k_g5k": {
-  "name": "Cheery Snowglobe",
-  "kana": "チリー・スノウグロウブ",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_1901_v068_28k_g5k": {
   "name": "Rollicking Greenhouse",
   "kana": "ラリキング・グリーンハウス",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_1903_v068_28k_g5k": {
-  "name": "Beaming Cello",
-  "kana": "ビーミング・チェロウ",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_1921_v068_28k_g5k": {
@@ -3619,49 +2424,14 @@
   "kana": "ピースファル・マウンタン",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_1969_v068_28k_g5k": {
-  "name": "Glad Sandbar",
-  "kana": "グラド・サンドバル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_1996_v068_28k_g5k": {
-  "name": "Punctual Clock",
-  "kana": "パングクチューアル・クラク",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2006_v068_28k_g5k": {
-  "name": "Irreverent Ratchet",
-  "kana": "イレヴァーアント・ラチャト",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2013_v068_28k_g5k": {
   "name": "Bantering Cypress",
   "kana": "バンターイング・サイプラス",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_2017_v068_28k_g5k": {
-  "name": "Humble Wheelbarrow",
-  "kana": "ハムバル・ウィールベロウ",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2019_v068_28k_g5k": {
   "name": "Proud Tambourine",
   "kana": "プラウド・タムバーイーン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2026_v068_28k_g5k": {
-  "name": "Meticulous Pen",
-  "kana": "マティクヤラス・ペン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2045_v068_28k_g5k": {
-  "name": "Cheerful Chestnut",
-  "kana": "チルファル・チェスナト",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2074_v068_28k_g5k": {
-  "name": "Elated Muffin",
-  "kana": "イレイタド・マファン",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_2076_v068_28k_g5k": {
@@ -3689,16 +2459,6 @@
   "kana": "ジターイー・リバン",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_2126_v068_28k_g5k": {
-  "name": "Genuine Cabin",
-  "kana": "ジェンヤワン・カバン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2127_v068_28k_g5k": {
-  "name": "Exacting Rosette",
-  "kana": "イグザクティング・ラセト",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2134_v068_28k_g5k": {
   "name": "Compassionate Cup",
   "kana": "カムパシャナト・カプ",
@@ -3719,11 +2479,6 @@
   "kana": "イレヴァーアント・クラブアパル",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_2157_v068_28k_g5k": {
-  "name": "Charming Bouquet",
-  "kana": "チャルミング・ブーケイ",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2161_v068_28k_g5k": {
   "name": "Level Walnut",
   "kana": "レヴァル・ウォルナト",
@@ -3734,19 +2489,9 @@
   "kana": "ユーマーアス・ウドパイル",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_2171_v068_28k_g5k": {
-  "name": "Anxious Eggcup",
-  "kana": "アングクシャス・エグカプ",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2172_v068_28k_g5k": {
   "name": "Patient Overcoat",
   "kana": "ペイシャント・オウヴァーコウト",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2181_v068_28k_g5k": {
-  "name": "Exultant Wagon",
-  "kana": "イグザルタント・ワガン",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_2191_v068_28k_g5k": {
@@ -3774,16 +2519,6 @@
   "kana": "バザード・ユーカレイリー",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_2248_v068_28k_g5k": {
-  "name": "Daring Rowboat",
-  "kana": "デリング・ロウボウト",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2253_v068_28k_g5k": {
-  "name": "Joyous Scarecrow",
-  "kana": "ジョイアス・スカルクロウ",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2267_v068_28k_g5k": {
   "name": "Steady Comb",
   "kana": "ステディー・コウム",
@@ -3804,19 +2539,9 @@
   "kana": "イシリーアル・フェザー",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_2290_v068_28k_g5k": {
-  "name": "Affectionate Pompom",
-  "kana": "アフェクシャナト・パムパム",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2302_v068_28k_g5k": {
   "name": "Modest Seashell",
   "kana": "マダスト・シーシェル",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2306_v068_28k_g5k": {
-  "name": "Firm Foghorn",
-  "kana": "ファーム・ファグホルン",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_2308_v068_28k_g5k": {
@@ -3824,19 +2549,9 @@
   "kana": "アイラニク・ブクケイス",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_2350_v068_28k_g5k": {
-  "name": "Urgent Thimble",
-  "kana": "アージャント・シムバル",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2351_v068_28k_g5k": {
   "name": "Lovestruck Lantern",
   "kana": "ラヴズトラク・ランターン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2359_v068_28k_g5k": {
-  "name": "Dedicated Stamp",
-  "kana": "デダケイタド・スタムプ",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_2364_v068_28k_g5k": {
@@ -3887,16 +2602,6 @@
  "avocado_v2:vd2_r82_rep5k_2468_v068_28k_g5k": {
   "name": "Nonchalant Clothesline",
   "kana": "ナンシャラント・クロウズズライン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2471_v068_28k_g5k": {
-  "name": "Nervy Bowtie",
-  "kana": "ナーヴィー・バウタイ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2477_v068_28k_g5k": {
-  "name": "Boisterous Tractor",
-  "kana": "ボイスターアス・トラクター",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_2498_v068_28k_g5k": {
@@ -3959,11 +2664,6 @@
   "kana": "レストファル・レインクラウド",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_2595_v068_28k_g5k": {
-  "name": "Kindly Driftwood",
-  "kana": "カインドリー・ドリフトウド",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2682_v068_28k_g5k": {
   "name": "Breezy Marmalade",
   "kana": "ブリージー・マルマレイド",
@@ -3974,19 +2674,9 @@
   "kana": "カムファーティング・アヴァン",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep5k_2694_v068_28k_g5k": {
-  "name": "Stately Sailboat",
-  "kana": "ステイトリー・セイルボウト",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep5k_2696_v068_28k_g5k": {
   "name": "Fussy Washtub",
   "kana": "ファシー・ワシュタブ",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep5k_2700_v068_28k_g5k": {
-  "name": "Courtly Banister",
-  "kana": "コルトリー・バニスター",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep5k_2704_v068_28k_g5k": {
@@ -4009,16 +2699,6 @@
   "kana": "ガルダド・リリーパド",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep500_0443_v068_28k": {
-  "name": "Starstruck Cauldron",
-  "kana": "スタルストラク・カルドラン",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep500_0451_v068_28k": {
-  "name": "Sardonic Bulldozer",
-  "kana": "サルダニク・ブルドウザー",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep500_0453_v068_28k": {
   "name": "Poised Metronome",
   "kana": "ポイズド・メトロウノウム",
@@ -4029,19 +2709,9 @@
   "kana": "ウィストファル・トラングク",
   "missing": []
  },
- "avocado_v2:vd2_r82_rep500_0482_v068_28k": {
-  "name": "Bashful Candle",
-  "kana": "バシュファル・カンダル",
-  "missing": []
- },
  "avocado_v2:vd2_r82_rep500_0483_v068_28k": {
   "name": "Swaggering Lighthouse",
   "kana": "スワガーイング・ライトハウス",
-  "missing": []
- },
- "avocado_v2:vd2_r82_rep500_0484_v068_28k": {
-  "name": "Jubilant Windchime",
-  "kana": "ジューバラント・ウィンドチャイム",
   "missing": []
  },
  "avocado_v2:vd2_r82_rep1k_0135_v068_28k_g5k": {
@@ -4120,8 +2790,8 @@
   "missing": []
  },
  "avocado_v2:vg_sg_f531": {
-  "name": "Inquiring Snowglobe",
-  "kana": "インクワイアーイング・スノウグロウブ",
+  "name": "Eager Marble",
+  "kana": "イーガー・マーブル",
   "missing": []
  },
  "avocado_v2:vg_sg_f711": {
@@ -6007,6 +4677,1816 @@
  "avocado_v2:crypt_keeper": {
   "name": "Charming Key",
   "kana": "チャルミング・キー",
+  "missing": []
+ },
+ "avocado_v2:jolly_saint": {
+  "name": "Hearty Sleigh",
+  "kana": "ハルティー・スレイ",
+  "missing": []
+ },
+ "avocado_v2:jolly_elf": {
+  "name": "Sprightly Stocking",
+  "kana": "スプライトリー・スタキング",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_de_at_f278be19": {
+  "name": "Cautious Porthole",
+  "kana": "コシャス・ポルスオウル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_de_at_8a44f899": {
+  "name": "Clear Keyring",
+  "kana": "クリル・キーリング",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_de_at_42e5df80": {
+  "name": "Congenial Orchard",
+  "kana": "カンジーンヤル・オールチャード",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_de_at_c58ab958": {
+  "name": "Inventive Lever",
+  "kana": "インヴェンティヴ・レヴァー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_de_at_ceed7a0e": {
+  "name": "Nifty Sweater",
+  "kana": "ニフティー・スウェター",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_de_at_488a8f3b": {
+  "name": "Rugged Houseboat",
+  "kana": "ラガド・ハウスボウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_de_at_bbe2b689": {
+  "name": "Unflappable Shore",
+  "kana": "アンフラパバル・ショル",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_pt_br_817fe4a1": {
+  "name": "Amused Glider",
+  "kana": "アムユーズド・グライダー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_pt_br_b13a25f3": {
+  "name": "Awed Balloon",
+  "kana": "オード・バルーン",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_pt_br": {
+  "name": "Bantering Waterfall",
+  "kana": "バンターイング・ウォターフォル",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_pt_br_b668141a": {
+  "name": "Companionable Petal",
+  "kana": "カムパンヤンエイバル・ペタル",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_pt_br_5010bbc1": {
+  "name": "Considerate Envelope",
+  "kana": "カンシダーアト・エンヴァロウプ",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_pt_br_b85d2e43": {
+  "name": "Deliberate Backpack",
+  "kana": "ディリバーアト・バクパク",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_pt_br_90f5a638": {
+  "name": "Droll Barge",
+  "kana": "ドロウル・バルジ",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_pt_br_b88f1aea": {
+  "name": "Elated Garland",
+  "kana": "イレイタド・ガルランド",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_pt_br_8a46d375": {
+  "name": "Forthright Pencil",
+  "kana": "フォルスライト・ペンサル",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_pt_br": {
+  "name": "Gleeful Stream",
+  "kana": "グリーファル・ストリーム",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_pt_br_5851170f": {
+  "name": "Placid Sandbar",
+  "kana": "プラサド・サンドバル",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_pt_br_dd34fe88": {
+  "name": "Puzzled Cobblestone",
+  "kana": "パザルド・カバルストウン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_pt_br": {
+  "name": "Quizzical Bottle",
+  "kana": "クウィザカル・バタル",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_pt_br": {
+  "name": "Reflective Boardwalk",
+  "kana": "リフレクティヴ・ボルドウォク",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_pt_br": {
+  "name": "Sincere Cello",
+  "kana": "シンシル・チェロウ",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_pt_br_7e560c84": {
+  "name": "Sparkly Paintbox",
+  "kana": "スパルクリー・ペイントバクス",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_pt_br_2324b424": {
+  "name": "Stalwart Gong",
+  "kana": "ストルワート・ゴング",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_pt_br_4245240a": {
+  "name": "Welcoming Parachute",
+  "kana": "ウェルカミング・ペラシュート",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_pt_br": {
+  "name": "Witty Skateboard",
+  "kana": "ウィティー・スケイトボルド",
+  "missing": []
+ },
+ "avocado_v2:does_it_scouse_3": {
+  "name": "Gritty Scarf",
+  "kana": "グリティー・スカルフ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_zh_cn_e22f676de729": {
+  "name": "Delightful Riverboat",
+  "kana": "ディライトファル・リヴァーボウト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_zh_cn_f1ae03489192": {
+  "name": "Drifting Riverside",
+  "kana": "ドリフティング・リヴァーサイド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_zh_cn_0ab7a131d001": {
+  "name": "Even Snowfall",
+  "kana": "イーヴィン・スノウファル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_zh_cn_615dc010f130": {
+  "name": "Imposing Redwood",
+  "kana": "イムポウジング・レドウド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_zh_cn_41f6a4480d3f": {
+  "name": "Jocular Seesaw",
+  "kana": "ジャクヤラー・シーソ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_zh_cn_a19351c1ad4b": {
+  "name": "Learned Lamplight",
+  "kana": "ラーンド・ラムプライト",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_zh_cn_033d776d": {
+  "name": "Reassuring Glider",
+  "kana": "リーアシュリング・グライダー",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_zh_cn_0d9451fc7d6f": {
+  "name": "Rustling Orchard",
+  "kana": "ラスリング・オールチャード",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_zh_cn_2dcea7d1": {
+  "name": "Snug Balcony",
+  "kana": "スナグ・バルカニー",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_nl_be_87c05c57": {
+  "name": "Adoring Orchard",
+  "kana": "アドリング・オールチャード",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_nl_be_747fc5cc": {
+  "name": "Affectionate Lamp",
+  "kana": "アフェクシャナト・ラムプ",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_nl_be_d5da3da6": {
+  "name": "Articulate Chalk",
+  "kana": "アルティクヤレイト・チャク",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_nl_be_1b083160": {
+  "name": "Baffled Saucepan",
+  "kana": "バファルド・ソスパン",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_nl_be_4ad97233": {
+  "name": "Booming Cave",
+  "kana": "ブーミング・ケイヴ",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_nl_be_da439873": {
+  "name": "Buzzing Snowball",
+  "kana": "バジング・スノウボル",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_nl_be_a6da3a36": {
+  "name": "Fascinated Shovel",
+  "kana": "ファサネイタド・シャヴァル",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_nl_be_3eb45b57": {
+  "name": "Polite Doorstep",
+  "kana": "パライト・ドルステプ",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_nl_be_307af215": {
+  "name": "Quick Marker",
+  "kana": "クウィク・マルカー",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_nl_be_1a9fbe3e": {
+  "name": "Quirky Dewdrop",
+  "kana": "クワーキー・ドードラプ",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_nl_be_a65b17c2": {
+  "name": "Solid Bookcase",
+  "kana": "サラド・ブクケイス",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_nl_nl_89a4e107": {
+  "name": "Direct Signpost",
+  "kana": "ダーエクト・サインポウスト",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_nl_nl_24598486": {
+  "name": "Encouraging Kiosk",
+  "kana": "エンカーイジング・キーオースク",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_nl_nl_eeaa17885c5a": {
+  "name": "Festive Daffodil",
+  "kana": "フェスティヴ・ダファディル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_nl_nl_3de33690": {
+  "name": "Huffy Radiator",
+  "kana": "ハフィー・レイディーエイター",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_nl_nl_8ef19639": {
+  "name": "Humorous Kazoo",
+  "kana": "ユーマーアス・カズー",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_nl_nl_39688e8f": {
+  "name": "Loyal Fireplace",
+  "kana": "ロイアル・ファイアープレイス",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_nl_nl_431da3cb": {
+  "name": "Modest Shed",
+  "kana": "マダスト・シェド",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_nl_nl_f893028c": {
+  "name": "Pleasant Dune",
+  "kana": "プレザント・ドーン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_nl_nl_154173a8cf86": {
+  "name": "Serene Feather",
+  "kana": "サーイーン・フェザー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_nl_nl_437dda77": {
+  "name": "Tireless Hammer",
+  "kana": "タイアーラス・ハマー",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_nl_nl_af292de513af": {
+  "name": "Toasty Greenhouse",
+  "kana": "トウアスタイ・グリーンハウス",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_nl_nl_5fc87fc5": {
+  "name": "Weighty Dock",
+  "kana": "ウェイティー・ダク",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_nl_nl_1bcbff74": {
+  "name": "Zestful Ukulele",
+  "kana": "ゼストファル・ユーカレイリー",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_pt_pt": {
+  "name": "Affable Parasol",
+  "kana": "アファバル・ペラサル",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_pt_pt": {
+  "name": "Amiable Postcard",
+  "kana": "エイミーアバル・ポウストカルド",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_pt_pt": {
+  "name": "Amused Raft",
+  "kana": "アムユーズド・ラフト",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_pt_pt": {
+  "name": "Astonished Awning",
+  "kana": "アスタニシュト・アニング",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_pt_pt": {
+  "name": "Beaming Pinwheel",
+  "kana": "ビーミング・ピンウィール",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_pt_pt": {
+  "name": "Composed Terrace",
+  "kana": "カムポウズド・テラス",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_pt_pt": {
+  "name": "Courteous Footbridge",
+  "kana": "カーティーアス・フトブリジ",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_pt_pt": {
+  "name": "Deadpan Tugboat",
+  "kana": "デドパン・タグボウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_pt_pt": {
+  "name": "Deliberate Porthole",
+  "kana": "ディリバーアト・ポルスオウル",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_pt_pt": {
+  "name": "Delighted Fountain",
+  "kana": "ディライタド・ファウンタン",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_pt_pt": {
+  "name": "Earnest Pier",
+  "kana": "アーニスト・ピル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_pt_pt": {
+  "name": "Forthright Backpack",
+  "kana": "フォルスライト・バクパク",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_pt_pt": {
+  "name": "Jovial Courtyard",
+  "kana": "ジョウヴィーアル・コルトヤルド",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_pt_pt": {
+  "name": "Pensive Raincoat",
+  "kana": "ペンシヴ・レインコウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_pt_pt": {
+  "name": "Reassuring Windmill",
+  "kana": "リーアシュリング・ウィンドミル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_pt_pt": {
+  "name": "Wondering Cork",
+  "kana": "ワンダーイング・コルク",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_es_es": {
+  "name": "Amiable Window",
+  "kana": "エイミーアバル・ウィンドウ",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_es_es": {
+  "name": "Considerate Trellis",
+  "kana": "カンシダーアト・トレラス",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_es_es": {
+  "name": "Cordial Awning",
+  "kana": "コルジャル・アニング",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_es_es": {
+  "name": "Deadpan Anchor",
+  "kana": "デドパン・アングカー",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_es_es": {
+  "name": "Earnest Porch",
+  "kana": "アーニスト・ポルチ",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_es_es": {
+  "name": "Forthright Planter",
+  "kana": "フォルスライト・プランター",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_es_es": {
+  "name": "Gleeful Crayon",
+  "kana": "グリーファル・クレイアン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_es_es": {
+  "name": "Inquisitive Seashell",
+  "kana": "インクウィジティヴ・シーシェル",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_es_es": {
+  "name": "Sincere Footbridge",
+  "kana": "シンシル・フトブリジ",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_es_es": {
+  "name": "Upbeat Glider",
+  "kana": "アプビート・グライダー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_es_es": {
+  "name": "Wondering Buoy",
+  "kana": "ワンダーイング・ブーイー",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_fr_fr": {
+  "name": "Amused Rowboat",
+  "kana": "アムユーズド・ロウボウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_fr_fr": {
+  "name": "Attentive Footbridge",
+  "kana": "アテンティヴ・フトブリジ",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_fr_fr": {
+  "name": "Balanced Fountain",
+  "kana": "バランスト・ファウンタン",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_fr_fr": {
+  "name": "Cheerful Carousel",
+  "kana": "チルファル・ケラセル",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_fr_fr": {
+  "name": "Heartfelt Violin",
+  "kana": "ハルトフェルト・ヴァイアリン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_fr_fr": {
+  "name": "Inquisitive Thimble",
+  "kana": "インクウィジティヴ・シムバル",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_fr_fr": {
+  "name": "Reflective Gazebo",
+  "kana": "リフレクティヴ・ガジーボウ",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_fr_fr": {
+  "name": "Startled Turntable",
+  "kana": "スタルタルド・ターンテイバル",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_fr_fr": {
+  "name": "Steadfast Porthole",
+  "kana": "ステドファスト・ポルスオウル",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_fr_fr": {
+  "name": "Unfazed Sailboat",
+  "kana": "アンフェイズド・セイルボウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_fr_fr": {
+  "name": "Welcoming Courtyard",
+  "kana": "ウェルカミング・コルトヤルド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_fr_fr_66454fdf8dee": {
+  "name": "Collected Skylight",
+  "kana": "カレクタド・スカイライト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_fr_fr_ab1b57c7affa": {
+  "name": "Direct Chessboard",
+  "kana": "ダーエクト・チェスボルド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_fr_fr_0de9c650f75a": {
+  "name": "Fond Waterfall",
+  "kana": "ファンド・ウォターフォル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_fr_fr_b9aad83ed84c": {
+  "name": "Kindhearted Lamppost",
+  "kana": "カインドハルタド・ラムプポウスト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_fr_fr_2ef91016331c": {
+  "name": "Stalwart Summit",
+  "kana": "ストルワート・サマト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_fr_fr_b73c4cd68a9f": {
+  "name": "Steadying Canopy",
+  "kana": "ステディーイング・カナピー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_fr_ca": {
+  "name": "Candid Pinecone",
+  "kana": "カンダド・パインコウン",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_fr_ca": {
+  "name": "Consoling Cottage",
+  "kana": "カンソウリング・カタジ",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_fr_ca": {
+  "name": "Cranky Accordion",
+  "kana": "クラングキー・アコルディーアン",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_fr_ca": {
+  "name": "Earnest Woodstove",
+  "kana": "アーニスト・ウドストウヴ",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_fr_ca": {
+  "name": "Easygoing Fiddle",
+  "kana": "イージーゴウイング・フィダル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_fr_ca": {
+  "name": "Genial Toboggan",
+  "kana": "ジーンヤル・タバガン",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_fr_ca": {
+  "name": "Gleeful Skate",
+  "kana": "グリーファル・スケイト",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_fr_ca": {
+  "name": "Grouchy Cobblestone",
+  "kana": "グラウチー・カバルストウン",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_fr_ca": {
+  "name": "Keen Snowmobile",
+  "kana": "キーン・スノウモウビール",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_fr_ca": {
+  "name": "Measured Snowshoe",
+  "kana": "メジャード・スノウシュー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_fr_ca": {
+  "name": "Savvy Parka",
+  "kana": "サヴィー・パルカ",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_fr_ca": {
+  "name": "Upbeat Sleigh",
+  "kana": "アプビート・スレイ",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_fr_ca": {
+  "name": "Welcoming Cabin",
+  "kana": "ウェルカミング・カバン",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_de_de_65b9ed32": {
+  "name": "Charming Tablecloth",
+  "kana": "チャルミング・テイバルクロス",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_de_de_eb4af776": {
+  "name": "Hospitable Porch",
+  "kana": "ハスピタバル・ポルチ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_de_de_5d5393f1ddde": {
+  "name": "Carefree Patio",
+  "kana": "ケルフリー・パティーオウ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_de_de_3c1014423fb8": {
+  "name": "Chipper Daybreak",
+  "kana": "チパー・デイブレイク",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_de_de_73ad0b9cf656": {
+  "name": "Commanding Tugboat",
+  "kana": "カマンディング・タグボウト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_de_de_dda441af87aa": {
+  "name": "Exacting Windmill",
+  "kana": "イグザクティング・ウィンドミル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_de_de_30dcf091bca0": {
+  "name": "Grounded Cabin",
+  "kana": "グラウンディド・カバン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_de_de_f3acdc6b": {
+  "name": "Grumbling Tram",
+  "kana": "グラムバリング・トラム",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_de_de_9ad863b3a32f": {
+  "name": "Mild Greenhouse",
+  "kana": "マイルド・グリーンハウス",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_de_de_e08bcd18302d": {
+  "name": "Plucky Scooter",
+  "kana": "プラキー・スクーター",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_de_de_734c6753c436": {
+  "name": "Practical Toolbox",
+  "kana": "プラクタカル・トゥールボクス",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_de_de_7e1a682a4419": {
+  "name": "Rumbling Oven",
+  "kana": "ラムバリング・アヴァン",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_de_de_2b6b9b86": {
+  "name": "Skipping Sparkler",
+  "kana": "スキピング・スパークラー",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_de_ch_2fee53f7": {
+  "name": "Delightful Sled",
+  "kana": "ディライトファル・スレド",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_de_ch_b35f1028": {
+  "name": "Grounded Glacier",
+  "kana": "グラウンディド・グレイシャー",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_de_ch_0764c9ed": {
+  "name": "Joking Saxophone",
+  "kana": "ジョウキング・サクサフォウン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_de_ch_b23d5eed": {
+  "name": "Outspoken Toolbox",
+  "kana": "アウトスポウカン・トゥールボクス",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_de_ch_9a72877a": {
+  "name": "Questing Snowshoe",
+  "kana": "クウェストイング・スノウシュー",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_de_ch_f7452571": {
+  "name": "Staunch Waterfall",
+  "kana": "ストンチ・ウォターフォル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_hi_in_73851ed1": {
+  "name": "Absorbed Sketchpad",
+  "kana": "アブゾルブド・スケチパド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_a5a87e1424a8": {
+  "name": "Astute Stopwatch",
+  "kana": "アストゥート・スタプワチ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_49057d8b7764": {
+  "name": "Benevolent Bonfire",
+  "kana": "バネヴァラント・バンファイアー",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_hi_in_3133c583": {
+  "name": "Bouncy Scooter",
+  "kana": "バウンシー・スクーター",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_hi_in_aee03713": {
+  "name": "Buoyant Bookmark",
+  "kana": "ボイアント・ブクマルク",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_hi_in_eab28b5c": {
+  "name": "Captivated Flute",
+  "kana": "カプティヴェイティド・フルート",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_0ff68beb6401": {
+  "name": "Cool Ruler",
+  "kana": "クール・ルーラー",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_hi_in_1b769592": {
+  "name": "Even Anchor",
+  "kana": "イーヴィン・アングカー",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_hi_in_6ef91213": {
+  "name": "Fizzy Swing",
+  "kana": "フィジー・スウィング",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_hi_in_1021f742": {
+  "name": "Generous Sunbeam",
+  "kana": "ジェナーアス・サンビーム",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_4d8948f86d21": {
+  "name": "Glad Seashore",
+  "kana": "グラド・シーショル",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_hi_in_57e768b6": {
+  "name": "Hardy Gatepost",
+  "kana": "ハルディー・ゲイトポウスト",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_hi_in_9afd2518": {
+  "name": "Hopeful Sunrise",
+  "kana": "ホウプファル・サンライズ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_aa9f931cc146": {
+  "name": "Humming Ferryboat",
+  "kana": "ハミング・フェリーボウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_hi_in_f34887d6": {
+  "name": "Mighty Tower",
+  "kana": "マイティー・タウアー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_hi_in_3d360e49": {
+  "name": "Perplexed Map",
+  "kana": "パープレクスト・マプ",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_hi_in_0c994afa": {
+  "name": "Quizzical Tambourine",
+  "kana": "クウィザカル・タムバーイーン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_hi_in_280d19eb": {
+  "name": "Reflective Pebble",
+  "kana": "リフレクティヴ・ペバル",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_hi_in_c8f8aaaf": {
+  "name": "Relaxed Button",
+  "kana": "リラクスト・バタン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_67c298a20950": {
+  "name": "Softhearted Lakeside",
+  "kana": "サフトハルタド・レイクサイド",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_hi_in_d3e70d4b": {
+  "name": "Spirited Volleyball",
+  "kana": "スピリティド・ヴァリーボル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_1c86b596fb98": {
+  "name": "Sprightly Sunbeam",
+  "kana": "スプライトリー・サンビーム",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_448d05435b94": {
+  "name": "Thunderous Cavern",
+  "kana": "サンダーアス・カヴァーン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_65949c1eacdf": {
+  "name": "Tranquil Courtyard",
+  "kana": "トラングクワル・コルトヤルド",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_hi_in_6de2fb4d": {
+  "name": "Unflustered Lamppost",
+  "kana": "アンフラスタード・ラムプポウスト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_hi_in_edde950cf361": {
+  "name": "Zingy Banjo",
+  "kana": "ジンギー・バンジョウ",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_it_it": {
+  "name": "Affable Courtyard",
+  "kana": "アファバル・コルトヤルド",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_it_it": {
+  "name": "Amused Easel",
+  "kana": "アムユーズド・イーザル",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_it_it": {
+  "name": "Animated Mural",
+  "kana": "アナメイティド・ムユラル",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_it_it": {
+  "name": "Attentive Portico",
+  "kana": "アテンティヴ・ポルタコウ",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_it_it": {
+  "name": "Bemused Colonnade",
+  "kana": "ビムユーズド・カラネイド",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_it_it": {
+  "name": "Companionable Footpath",
+  "kana": "カムパンヤンエイバル・フトパス",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_it_it": {
+  "name": "Deliberate Pergola",
+  "kana": "ディリバーアト・パーガラ",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_it_it": {
+  "name": "Delighted Mosaic",
+  "kana": "ディライタド・モウゼイイク",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_it_it": {
+  "name": "Helpful Trestle",
+  "kana": "ヘルプファル・トレサル",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_it_it": {
+  "name": "Pensive Canopy",
+  "kana": "ペンシヴ・カナピー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_it_it": {
+  "name": "Pragmatic Basket",
+  "kana": "プラグマティク・バスカト",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_it_it": {
+  "name": "Reassuring Pitcher",
+  "kana": "リーアシュリング・ピチャー",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_it_it": {
+  "name": "Steadfast Flagstone",
+  "kana": "ステドファスト・フラグストウン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_it_it_86969d4c81b2": {
+  "name": "Plain Quill",
+  "kana": "プレイン・クウィル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_it_it_8b8ec45f2978": {
+  "name": "Sturdy Bridge",
+  "kana": "スターディー・ブリジ",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_ja_jp_0d7c0b58": {
+  "name": "Affirming Bookmark",
+  "kana": "アファーミング・ブクマルク",
+  "missing": []
+ },
+ "avocado_v2:vd5755_ja_jp_9691eb03": {
+  "name": "Articulate Podium",
+  "kana": "アルティクヤレイト・ポウディーアム",
+  "missing": []
+ },
+ "avocado_v2:vd7409_ja_jp_80feffae": {
+  "name": "Breezy Bicycle",
+  "kana": "ブリージー・バイシカル",
+  "missing": []
+ },
+ "avocado_v2:vd3850_ja_jp_8ecf5fe9": {
+  "name": "Chipper Confetti",
+  "kana": "チパー・カンフェティー",
+  "missing": []
+ },
+ "avocado_v2:vd8380_ja_jp_ffdfef44": {
+  "name": "Commanding Cello",
+  "kana": "カマンディング・チェロウ",
+  "missing": []
+ },
+ "avocado_v2:vd3654_ja_jp_372c16e1": {
+  "name": "Cozy Garden",
+  "kana": "コウジー・ガルダン",
+  "missing": []
+ },
+ "avocado_v2:vd5984_ja_jp_bb4fb693": {
+  "name": "Dry Tuba",
+  "kana": "ドライ・トゥーバ",
+  "missing": []
+ },
+ "avocado_v2:vd5597_ja_jp_feafc247": {
+  "name": "Eloquent Lamp",
+  "kana": "エラクワント・ラムプ",
+  "missing": []
+ },
+ "avocado_v2:vd4439_ja_jp_2545cc3e": {
+  "name": "Gruff Flint",
+  "kana": "グラフ・フリント",
+  "missing": []
+ },
+ "avocado_v2:vd5007_ja_jp_34cb081f": {
+  "name": "Impish Jellybean",
+  "kana": "イムピシュ・ジェリービーン",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_ja_jp_ecf34062": {
+  "name": "Kindly Bookend",
+  "kana": "カインドリー・ブケンド",
+  "missing": []
+ },
+ "avocado_v2:vd9341_ja_jp_05e99074": {
+  "name": "Kindly Scroll",
+  "kana": "カインドリー・スクロウル",
+  "missing": []
+ },
+ "avocado_v2:vd7547_ja_jp_9b8d7b0e": {
+  "name": "Methodical Kazoo",
+  "kana": "マサダカル・カズー",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_ja_jp_4a86a6a2": {
+  "name": "Peaceful Futon",
+  "kana": "ピースファル・フータン",
+  "missing": []
+ },
+ "avocado_v2:vd7427_ja_jp_f8f1baac": {
+  "name": "Placid Mountain",
+  "kana": "プラサド・マウンタン",
+  "missing": []
+ },
+ "avocado_v2:vd8963_ja_jp_78a22278": {
+  "name": "Polished Key",
+  "kana": "パリシュト・キー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_ja_jp_26bbdce0": {
+  "name": "Questing Comet",
+  "kana": "クウェストイング・カマト",
+  "missing": []
+ },
+ "avocado_v2:vd7351_ja_jp_5af361ea": {
+  "name": "Serene Window",
+  "kana": "サーイーン・ウィンドウ",
+  "missing": []
+ },
+ "avocado_v2:vd5022_ja_jp_a7f2764e": {
+  "name": "Sunny Lunchbox",
+  "kana": "サニー・ランチバクス",
+  "missing": []
+ },
+ "avocado_v2:vd4206_ja_jp_097915d9": {
+  "name": "Tender Chime",
+  "kana": "テンダー・チャイム",
+  "missing": []
+ },
+ "avocado_v2:vd4342_ja_jp_1d6b1540": {
+  "name": "Twinkling Quilt",
+  "kana": "トウィングカリング・クウィルト",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_ko_kr": {
+  "name": "Affable Sailboat",
+  "kana": "アファバル・セイルボウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_ko_kr": {
+  "name": "Bemused Windsock",
+  "kana": "ビムユーズド・ワインドサク",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_ko_kr": {
+  "name": "Brisk Skateboard",
+  "kana": "ブリスク・スケイトボルド",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_ko_kr": {
+  "name": "Buoyant Ribbon",
+  "kana": "ボイアント・リバン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_ko_kr": {
+  "name": "Cordial Footbridge",
+  "kana": "コルジャル・フトブリジ",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_ko_kr": {
+  "name": "Curious Raincoat",
+  "kana": "クユリーアス・レインコウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_ko_kr": {
+  "name": "Forthright Envelope",
+  "kana": "フォルスライト・エンヴァロウプ",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_ko_kr": {
+  "name": "Genial Bay",
+  "kana": "ジーンヤル・ベイ",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_ko_kr": {
+  "name": "Gracious Pebble",
+  "kana": "グレイシャス・ペバル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_ko_kr": {
+  "name": "Inquiring Raindrop",
+  "kana": "インクワイアーイング・レインドラプ",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_ko_kr": {
+  "name": "Jovial Boardwalk",
+  "kana": "ジョウヴィーアル・ボルドウォク",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_ko_kr": {
+  "name": "Measured Overpass",
+  "kana": "メジャード・オウヴァーパス",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_ko_kr": {
+  "name": "Mellow Jar",
+  "kana": "メロウ・ジャル",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_ko_kr": {
+  "name": "Thoughtful Terrace",
+  "kana": "ソトファル・テラス",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_ko_kr": {
+  "name": "Unruffled Barge",
+  "kana": "アンラファルド・バルジ",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_ko_kr": {
+  "name": "Wry Tugboat",
+  "kana": "ライ・タグボウト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_4b4c3cc8e5ff": {
+  "name": "Clipped Bookmark",
+  "kana": "クリプト・ブクマルク",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_c8a5ccf5c97d": {
+  "name": "Grand Glacier",
+  "kana": "グランド・グレイシャー",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_438e89c6c06d": {
+  "name": "Kindly Pavilion",
+  "kana": "カインドリー・パヴィルヤン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_f55df6384208": {
+  "name": "Rolling Hillside",
+  "kana": "ロウリング・ヒルサイド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_af79a88c902b": {
+  "name": "Sedate Campfire",
+  "kana": "シデイト・カムプファイアー",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_c0efd20f3d1c": {
+  "name": "Snug Lounge",
+  "kana": "スナグ・ラウンジ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_207efa763cbb": {
+  "name": "Spry Rocket",
+  "kana": "スプライ・ラカト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_8f0920621e4d": {
+  "name": "Studious Bookshelf",
+  "kana": "ストゥーディーアス・ブクシェルフ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_70bc27d3a9a6": {
+  "name": "Vibrant Xylophone",
+  "kana": "ヴァイブラント・ザイラフォウン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ko_kr_bac0ff22f21c": {
+  "name": "Wholehearted Forest",
+  "kana": "ホウルハルティド・フォラスト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ms_my_c55f1d6ae2f7": {
+  "name": "Affectionate Guitar",
+  "kana": "アフェクシャナト・ギタル",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_ms_my_c80a2c6e": {
+  "name": "Agreeable Marina",
+  "kana": "アグリーアバル・マーイーナ",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_ms_my_41f88845": {
+  "name": "Airy Jar",
+  "kana": "エリー・ジャル",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_ms_my_eb965bff": {
+  "name": "Amicable Umbrella",
+  "kana": "アミカバル・アムブレラ",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_ms_my_cc441a98": {
+  "name": "Avid Puzzle",
+  "kana": "アヴァド・パザル",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_ms_my_8dc14dbd": {
+  "name": "Bookish Paperback",
+  "kana": "ブキシュ・ペイパーバク",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ms_my_163170096c1e": {
+  "name": "Calm Pier",
+  "kana": "カム・ピル",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_ms_my_7ab8ef46": {
+  "name": "Careful Sandpaper",
+  "kana": "ケルファル・サンドペイパー",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_ms_my_89a7520d": {
+  "name": "Chattering Creek",
+  "kana": "チャターイング・クリーク",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_ms_my_2a6181b4": {
+  "name": "Chirpy Clarinet",
+  "kana": "チャーピー・クレラネト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ms_my_7e24fd0f3871": {
+  "name": "Dynamic Bongo",
+  "kana": "ダイナミク・バングゴウ",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_ms_my_fbb9100e": {
+  "name": "Eager Treehouse",
+  "kana": "イーガー・トリーハウス",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_ms_my_ae0150c6": {
+  "name": "Heartening Cottage",
+  "kana": "ハルタニング・カタジ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ms_my_e36bd3723750": {
+  "name": "Level Ladder",
+  "kana": "レヴァル・ラダー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_ms_my_23513d1f": {
+  "name": "Obliging Umbrella",
+  "kana": "アブライジング・アムブレラ",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_ms_my_fdf90f9d": {
+  "name": "Peppy Balloon",
+  "kana": "ペピー・バルーン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ms_my_89194fd95bd9": {
+  "name": "Pleased Island",
+  "kana": "プリーズド・アイランド",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_ms_my_35e910b5": {
+  "name": "Rousing Drumroll",
+  "kana": "ラウジング・ドラムロウル",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_ms_my_5f4e0680": {
+  "name": "Rugged Cliff",
+  "kana": "ラガド・クリフ",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_ms_my_aa4b23e3": {
+  "name": "Witty Trombone",
+  "kana": "ウィティー・トラムボウン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_ms_sg_d9331821": {
+  "name": "Caring Lakeshore",
+  "kana": "ケリング・レイクショル",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_ms_sg_d6a9e5cf": {
+  "name": "Sheltering Riverbank",
+  "kana": "シェルターイング・リヴァーバングク",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_es_mx_e8a8212f": {
+  "name": "Agreeable Patio",
+  "kana": "アグリーアバル・パティーオウ",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_es_mx": {
+  "name": "Chatty Balcony",
+  "kana": "チャティー・バルカニー",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_es_mx": {
+  "name": "Cheery Pinwheel",
+  "kana": "チリー・ピンウィール",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_es_mx_823179f1": {
+  "name": "Congenial Terrace",
+  "kana": "カンジーンヤル・テラス",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_es_mx": {
+  "name": "Considerate Awning",
+  "kana": "カンシダーアト・アニング",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_es_mx_ba6d640d": {
+  "name": "Cordial Glider",
+  "kana": "コルジャル・グライダー",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_es_mx": {
+  "name": "Curious Fountain",
+  "kana": "クユリーアス・ファウンタン",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_es_mx": {
+  "name": "Dignified Archway",
+  "kana": "ディグナファイド・アルチウェイ",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_es_mx": {
+  "name": "Forthright Basket",
+  "kana": "フォルスライト・バスカト",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_es_mx": {
+  "name": "Gracious Courtyard",
+  "kana": "グレイシャス・コルトヤルド",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_es_mx_2d846571": {
+  "name": "Grand Archway",
+  "kana": "グランド・アルチウェイ",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_es_mx": {
+  "name": "Inquiring Cobblestone",
+  "kana": "インクワイアーイング・カバルストウン",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_es_mx": {
+  "name": "Jaunty Jacaranda",
+  "kana": "ジョンティー・ジャクアーアンダ",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_es_mx_fce72dc5": {
+  "name": "Pondering Pebble",
+  "kana": "パンダーイング・ペバル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_es_mx": {
+  "name": "Practical Harmonica",
+  "kana": "プラクタカル・ハルマニカ",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_es_mx": {
+  "name": "Sensible Wagon",
+  "kana": "センサバル・ワガン",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_es_mx": {
+  "name": "Thoughtful Blanket",
+  "kana": "ソトファル・ブラングカト",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_es_mx": {
+  "name": "Unconvinced Broom",
+  "kana": "アンカンヴィンスト・ブルーム",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_es_mx": {
+  "name": "Unflappable Lagoon",
+  "kana": "アンフラパバル・ラグーン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_es_mx_408ab1d8": {
+  "name": "Vivid Cloud",
+  "kana": "ヴィヴァド・クラウド",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_es_mx": {
+  "name": "Wry Marimba",
+  "kana": "ライ・マーイムバ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_3c1e948ebd14": {
+  "name": "Cheerful Sunbeam",
+  "kana": "チルファル・サンビーム",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_pl_pl_c29b0af2": {
+  "name": "Faithful Rowboat",
+  "kana": "フェイスファル・ロウボウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_pl_pl_d2a13af4": {
+  "name": "Fun Trampoline",
+  "kana": "ファン・トラムパリーン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_b1ac518cbafd": {
+  "name": "Humble Cardigan",
+  "kana": "ハムバル・カルディガン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_11cf873db544": {
+  "name": "Imposing Tugboat",
+  "kana": "イムポウジング・タグボウト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_b8c4e9209b8a": {
+  "name": "Lucid Glider",
+  "kana": "ルーサド・グライダー",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_da11678abb70": {
+  "name": "Mild Blanket",
+  "kana": "マイルド・ブラングカト",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_pl_pl_75a3dcba": {
+  "name": "Nimble Ladder",
+  "kana": "ニムバル・ラダー",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_pl_pl_a488b942": {
+  "name": "Punchy Pinecone",
+  "kana": "パンチー・パインコウン",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_pl_pl_14de7c35": {
+  "name": "Smiling Garden",
+  "kana": "スマイリング・ガルダン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_a288e1b8e0b1": {
+  "name": "Snug Hammock",
+  "kana": "スナグ・ハマク",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_1c56da8aa8fa": {
+  "name": "Softhearted Scarf",
+  "kana": "サフトハルタド・スカルフ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_4ce2ff48c732": {
+  "name": "Soothing Sofa",
+  "kana": "スージング・ソウファ",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_pl_pl_26fd7c63": {
+  "name": "Sparkly Sprinkler",
+  "kana": "スパルクリー・スプリングクラー",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_0dcee7ca2f0a": {
+  "name": "Tidy Stopwatch",
+  "kana": "タイディー・スタプワチ",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_pl_pl_73ad2044": {
+  "name": "Truthful Matchbox",
+  "kana": "トルースファル・マチバクス",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pl_pl_f6efdb720aca": {
+  "name": "Uplifted Bicycle",
+  "kana": "アプリフティド・バイシカル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_br_59facf0f1be8": {
+  "name": "Ambling Boardwalk",
+  "kana": "アムバリング・ボルドウォク",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_br_534add51e998": {
+  "name": "Blissful Lagoon",
+  "kana": "ブリスファル・ラグーン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_br_e2d7c2ba510b": {
+  "name": "Content Woodland",
+  "kana": "カンテント・ウドランド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_br_e8ef447d3024": {
+  "name": "Gruff Woodpile",
+  "kana": "グラフ・ウドパイル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_br_a89f3495dad4": {
+  "name": "Laughing Swing",
+  "kana": "ラフィング・スウィング",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_br_e461f4fd1384": {
+  "name": "Polished Sketchbook",
+  "kana": "パリシュト・スケチブク",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_br_89ce368f6197": {
+  "name": "Reliable Milepost",
+  "kana": "リライアバル・マイルポウスト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_br_cc20a0345210": {
+  "name": "Sympathetic Garden",
+  "kana": "シムパセティク・ガルダン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_br_44a5a076a669": {
+  "name": "Twinkling Confetti",
+  "kana": "トウィングカリング・カンフェティー",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_pt_6a8a1a7679b4": {
+  "name": "Beaming Bluebell",
+  "kana": "ビーミング・ブルーベル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_pt_418afe55e295": {
+  "name": "Crisp Snowglobe",
+  "kana": "クリスプ・スノウグロウブ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_pt_9c85b636136f": {
+  "name": "Folksy Barn",
+  "kana": "フォウクシー・バルン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_pt_24f0ebf8413e": {
+  "name": "Plainspoken Signpost",
+  "kana": "プレインスポウカン・サインポウスト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_pt_e26dceca0f2b": {
+  "name": "Robust Ridge",
+  "kana": "ロウバスト・リジ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_pt_5a99d4c74955": {
+  "name": "Rooted Grove",
+  "kana": "ルータド・グロウヴ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_pt_ee964d9b7589": {
+  "name": "Strolling Tram",
+  "kana": "ストロウリング・トラム",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_pt_8ca29bdf7ec0": {
+  "name": "Trusty Fireside",
+  "kana": "トラスティー・ファイアーサイド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_pt_pt_ec72314ad44a": {
+  "name": "Whistling Steamboat",
+  "kana": "ウィスリング・スティームボウト",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_en_sg_6c6fa587": {
+  "name": "Amusing Scooter",
+  "kana": "アムユージング・スクーター",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_en_sg_399807c7": {
+  "name": "Assured Cushion",
+  "kana": "アシュルド・クシャン",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_en_sg_5b75de62": {
+  "name": "Commanding Podium",
+  "kana": "カマンディング・ポウディーアム",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_en_sg_d8a6eaab": {
+  "name": "Convivial Park",
+  "kana": "カンヴィヴィーアル・パルク",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_en_sg_25f3daca": {
+  "name": "Cranky Engine",
+  "kana": "クラングキー・エンジャン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_en_sg_3e4414d5": {
+  "name": "Deft Stencil",
+  "kana": "デフト・ステンシル",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_en_sg_d7f2c8d0": {
+  "name": "Easy Pavilion",
+  "kana": "イージー・パヴィルヤン",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_en_sg_a065574d": {
+  "name": "Exultant Hibiscus",
+  "kana": "イグザルタント・ヒビスカス",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_en_sg_477822ab": {
+  "name": "Fond Sunshade",
+  "kana": "ファンド・サンズヘイド",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_en_sg_53e48097": {
+  "name": "Gravelly Pier",
+  "kana": "グラヴァリー・ピル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_en_sg_ffc49c29": {
+  "name": "Lucid Canopy",
+  "kana": "ルーサド・カナピー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_en_sg_e4d2a9dd": {
+  "name": "Perky Teacup",
+  "kana": "パーキー・ティーカプ",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_en_sg_eecd6c78": {
+  "name": "Prudent Bookcase",
+  "kana": "プルーダント・ブクケイス",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_en_sg_43a555a3": {
+  "name": "Smooth Valley",
+  "kana": "スムーズ・ヴァリー",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_en_sg_bc9c753d": {
+  "name": "Sparkling Cymbal",
+  "kana": "スパルクリング・シムバル",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_en_sg_6fd0685f": {
+  "name": "Starry Skylight",
+  "kana": "スタリー・スカイライト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_mx_47c26b571fbe": {
+  "name": "Firm Cornerstone",
+  "kana": "ファーム・コルナーストウン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_mx_9f14b1605a7a": {
+  "name": "Honest Cloud",
+  "kana": "アナスト・クラウド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_mx_e25b2bc3f145": {
+  "name": "Staunch Mountain",
+  "kana": "ストンチ・マウンタン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_mx_8442cc8869c2": {
+  "name": "Summery Streamer",
+  "kana": "サマリー・ストリーマー",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_es_9b9d727e3d3f": {
+  "name": "Calming Valley",
+  "kana": "カミング・ヴァリー",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_es_5a22c44c512a": {
+  "name": "Cheeky Surfboard",
+  "kana": "チーキー・サーフボルド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_es_17df4bcc6aa9": {
+  "name": "Decisive Gatepost",
+  "kana": "ディサイシヴ・ゲイトポウスト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_es_7ed6ae55dfeb": {
+  "name": "Easygoing Rowboat",
+  "kana": "イージーゴウイング・ロウボウト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_es_5a3a9b2132f8": {
+  "name": "Kind Harp",
+  "kana": "カインド・ハルプ",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_es_e8c0acbd8b39": {
+  "name": "Paternal Dock",
+  "kana": "パターナル・ダク",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_es_c21022a17afd": {
+  "name": "Sunlit Tangerine",
+  "kana": "サンリト・タンジャーイーン",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_es_es_86d309dd46a5": {
+  "name": "Tidy Palette",
+  "kana": "タイディー・パラト",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_fr_ch_bc8f4293": {
+  "name": "Agreeable Boathouse",
+  "kana": "アグリーアバル・ボウトハウス",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_fr_ch_ccd957df": {
+  "name": "Engaging Footpath",
+  "kana": "エンゲイジング・フトパス",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_fr_ch_ae50ad81": {
+  "name": "Exacting Bobbin",
+  "kana": "イグザクティング・ババン",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_fr_ch_2c4a1d4e": {
+  "name": "Exuberant Snowflake",
+  "kana": "イグズーバーアント・スノウフレイク",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_fr_ch_03ae7753": {
+  "name": "Jocular Catamaran",
+  "kana": "ジャクヤラー・カタマーアン",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_fr_ch_5614d9a7": {
+  "name": "Pleasant Postcard",
+  "kana": "プレザント・ポウストカルド",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_fr_ch_59b63b1e": {
+  "name": "Pondering Saucer",
+  "kana": "パンダーイング・ソサー",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_fr_ch_2835400e": {
+  "name": "Stately Table",
+  "kana": "ステイトリー・テイバル",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_fr_ch_c373d70f": {
+  "name": "Unruffled Piano",
+  "kana": "アンラファルド・ピーアノウ",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_fr_ch_747f488d": {
+  "name": "Wholehearted Barn",
+  "kana": "ホウルハルティド・バルン",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID59_ta_in_52f13e41": {
+  "name": "Bright Pencil",
+  "kana": "ブライト・ペンサル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ta_in_93008916e987": {
+  "name": "Chuckling Cymbal",
+  "kana": "チャクリング・シムバル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID21_ta_in_530122f6": {
+  "name": "Clever Ruler",
+  "kana": "クレヴァー・ルーラー",
+  "missing": []
+ },
+ "avocado_v2:vdc_31875_ta_in_1624eeb1": {
+  "name": "Droll Violin",
+  "kana": "ドロウル・ヴァイアリン",
+  "missing": []
+ },
+ "avocado_v2:vdc_2783_ta_in_4a6d58f1": {
+  "name": "Exuberant Marble",
+  "kana": "イグズーバーアント・マルバル",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID15_ta_in_4c55b5da": {
+  "name": "Friendly Doorstep",
+  "kana": "フレンドリー・ドルステプ",
+  "missing": []
+ },
+ "avocado_v2:MAI_01_ta_in_d30f05a4": {
+  "name": "Glad Doorway",
+  "kana": "グラド・ドルウェイ",
+  "missing": []
+ },
+ "avocado_v2:vdc_12430_ta_in_c1b52df9": {
+  "name": "Gregarious Bus",
+  "kana": "グラゲリーアス・バス",
+  "missing": []
+ },
+ "avocado_v2:vdc_13210_ta_in_b0da793f": {
+  "name": "Grumbly Sandpaper",
+  "kana": "グラムブライ・サンドペイパー",
+  "missing": []
+ },
+ "avocado_v2:vdc_NOID19_ta_in_7e308716": {
+  "name": "Grumpy Calendar",
+  "kana": "グラムピー・カランダー",
+  "missing": []
+ },
+ "avocado_v2:vdc_11859_ta_in_46050e94": {
+  "name": "Joyous Bubble",
+  "kana": "ジョイアス・ババル",
+  "missing": []
+ },
+ "avocado_v2:vdc_21408_ta_in_b5aea60c": {
+  "name": "Punchy Clarinet",
+  "kana": "パンチー・クレラネト",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ta_in_e9cc1db40bd7": {
+  "name": "Seasoned Pillar",
+  "kana": "シーザンド・ピラー",
+  "missing": []
+ },
+ "avocado_v2:vdc_3756_ta_in_5cc54fcc": {
+  "name": "Sensible Signpost",
+  "kana": "センサバル・サインポウスト",
+  "missing": []
+ },
+ "avocado_v2:MAI_03_ta_in_b81a3247": {
+  "name": "Settled Pond",
+  "kana": "セタルド・パンド",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ta_in_799232b35748": {
+  "name": "Smiling Seaside",
+  "kana": "スマイリング・シーサイド",
+  "missing": []
+ },
+ "avocado_v2:vdc_5723_ta_in_340ff749": {
+  "name": "Steadfast Doorbell",
+  "kana": "ステドファスト・ドルベル",
+  "missing": []
+ },
+ "avocado_v2:vd_c8_ta_in_07dd3dd35896": {
+  "name": "Stoic Plateau",
+  "kana": "ストウイク・プラトウ",
+  "missing": []
+ },
+ "avocado_v2:vdc_2561_ta_in_d758dc9d": {
+  "name": "Sunlit Riverbank",
+  "kana": "サンリト・リヴァーバングク",
+  "missing": []
+ },
+ "avocado_v2:vdc_6534_ta_in_641439d9": {
+  "name": "Thorough Path",
+  "kana": "サーオウ・パス",
   "missing": []
  }
 }
